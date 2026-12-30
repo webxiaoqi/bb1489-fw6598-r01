@@ -2,6 +2,8 @@
 
 **BB-1489　·　#6598　·　林记　·　Blender 5.3.1**
 
+> **版权与授权**　本项目由林记为爪寻订单 #6598 制作。本仓库供订单核验和按约使用，未另行授予开源许可。订单以外的使用请先核实授权。[查看授权范围与版本凭据](rights/README.md)
+
 [主片 1080p](FW6598/07_output/FW6598_1080p24.mp4)　|　[轻量预览](FW6598/08_preview/shots/SH01_review.mp4)　|　[独立气流演示](FW6598/08_preview/study/FW6598_FLOW_study_1080p24.mp4)　|　[完整技术包](https://github.com/webxiaoqi/bb1489-fw6598-r01/releases)　|　[工程说明](FW6598/README.md)
 
 ![主片首、中、尾三帧。四块支脚落位，双轮圈逐步闭合，十二个座舱随轮体试转。](FW6598/08_preview/shots/SH01_contact.png)
