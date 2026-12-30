@@ -1,0 +1,1 @@
+bearing = pipe(.221,.15,.116,segs=96) | cut([cyl(.012,.24,segs=16,at=(.187*cos(2*pi*i/8),.187*sin(2*pi*i/8),0)) for i in range(8)])

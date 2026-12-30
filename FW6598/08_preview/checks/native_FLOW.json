@@ -1,0 +1,86 @@
+{
+  "tag": "FLOW",
+  "source": "01_project/FW6598_flow.blend",
+  "sha256": "bdc48667a818e9e4288d9cbf47553133076031f5b70928707a6bf9407ab3e461",
+  "version": "5.3.1",
+  "scene": "FLOW   /   Crosswind • cabin 01",
+  "frames": [
+    1,
+    96
+  ],
+  "seconds": 4.0,
+  "frame_rate": 24,
+  "unit": "METRIC",
+  "unit_scale": 1.0,
+  "camera": "FLOW • travelling camera",
+  "camera_keys": [
+    [
+      "location",
+      0,
+      3
+    ],
+    [
+      "location",
+      1,
+      3
+    ],
+    [
+      "location",
+      2,
+      3
+    ]
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "size_percent": 100,
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 8,
+  "max_bounces": 2,
+  "adaptive_threshold": 0.054999999701976776,
+  "minimum_samples": 4,
+  "denoiser": "OPENIMAGEDENOISE",
+  "prefilter": "ACCURATE",
+  "render_path": "//../04_render/FLOW/FW_",
+  "format": "PNG",
+  "channels": "RGB",
+  "depth": 16,
+  "display": "sRGB",
+  "view": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.3499999940395355,
+  "gamma": 1.0,
+  "object_count": 180,
+  "mesh_instances": 173,
+  "geometry_blocks": 142,
+  "armature_count": 0,
+  "keyframes": 9,
+  "constraints": 1,
+  "materials": 18,
+  "stored_paths": [
+    "//..\\03_cache\\air"
+  ],
+  "libraries": 0,
+  "external_fonts": [],
+  "orphan_counts": {
+    "meshes": 0,
+    "materials": 0,
+    "actions": 0,
+    "armatures": 0,
+    "objects": 0,
+    "cameras": 0,
+    "lights": 0,
+    "curves": 0,
+    "collections": 0,
+    "node_groups": 0,
+    "texts": 0
+  },
+  "mesh_validation_repairs": [],
+  "missing_materials": [],
+  "required_addons": [],
+  "auto_execution_required": false,
+  "cache": "//../03_cache/air",
+  "base_main": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932"
+}

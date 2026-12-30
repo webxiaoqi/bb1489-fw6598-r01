@@ -1,0 +1,150 @@
+﻿item,seated,error
+Shoe • RF,23,0.0
+Shoe • LF,29,0.0
+Stud • RF.1,33,0.0
+Shoe • LB,35,0.0
+Stud • RF.2,36,0.0
+Stud • RF.3,39,0.0
+Stud • LF.1,39,0.0
+Shoe • RB,41,2.9802322387695312e-08
+Stud • RF.4,42,0.0
+Stud • LF.2,42,0.0
+Stud • LF.3,45,0.0
+Stud • LB.1,45,0.0
+Stud • LF.4,48,0.0
+Stud • LB.2,48,0.0
+Stud • LB.3,51,0.0
+Stud • RB.1,51,0.0
+Stud • LB.4,54,0.0
+Stud • RB.2,54,0.0
+Stud • RB.3,57,0.0
+Stud • RB.4,60,0.0
+Trestle • RF,73,0.0
+Trestle • LF,86,0.0
+Trestle • LB,99,0.0
+Trestle • RB,112,0.0
+Crosshead 0,117,0.0
+Cross-brace,118,0.0
+Cross-brace.001,118,0.0
+Crosshead 0.001,123,0.0
+Cross-brace.006,124,0.0
+Cross-brace.007,124,0.0
+Crosshead 1,126,0.0
+Cross-brace.002,127,0.0
+Cross-brace.003,127,0.0
+Crosshead 1.001,132,0.0
+Cross-brace.008,133,0.0
+Cross-brace.009,133,0.0
+Crosshead 2,135,0.0
+Cross-brace.004,136,0.0
+Cross-brace.005,136,0.0
+Crosshead 2.001,141,0.0
+Cross-brace.010,142,0.0
+Cross-brace.011,142,0.0
+Bearing case -1,166,0.0
+Bearing case 1,172,0.0
+Axle,202,0.0
+Hub front,205,0.0
+Rotor flange,205,0.0
+Rotor finishing -1,205,0.0
+Hub back,205,0.0
+Rotor flange.001,205,0.0
+Rotor finishing 1,205,0.0
+Drive medallion 1,228,0.0
+Drive medallion -1,244,0.0
+Spar 06 1,255,0.0
+Spar 06 -1,259,0.0
+Spar 07 1,262,0.0
+Spar 07 -1,266,0.0
+Spar 05 1,269,0.0
+Spar 05 -1,273,0.0
+Spar 08 1,276,0.0
+Spar 08 -1,280,0.0
+Spar 04 1,283,0.0
+Spar 04 -1,287,0.0
+Spar 09 1,290,0.0
+Spar 09 -1,294,0.0
+Spar 03 1,297,0.0
+Spar 03 -1,301,0.0
+Spar 10 1,304,0.0
+Spar 10 -1,308,0.0
+Spar 02 1,311,0.0
+Spar 02 -1,315,0.0
+Spar 11 1,318,0.0
+Spar 11 -1,322,0.0
+Spar 01 1,325,0.0
+Spar 01 -1,329,0.0
+Spar 00 1,332,0.0
+Spar 00 -1,336,0.0
+Rail 05 1,360,0.0
+Rail 06 1,365,0.0
+Rail 05 -1,367,0.0
+Rail 04 1,370,0.0
+Rail 06 -1,372,0.0
+Rail 07 1,375,0.0
+Rail 04 -1,377,0.0
+Rail 03 1,380,0.0
+Rail 07 -1,382,0.0
+Rail 08 1,385,0.0
+Rail 03 -1,387,0.0
+Rail 00 1,390,0.0
+Rail 08 -1,392,0.0
+Rail 11 1,395,0.0
+Rail 00 -1,397,0.0
+Rail 01 1,400,0.0
+Rail 11 -1,402,0.0
+Rail 10 1,405,0.0
+Rail 01 -1,407,0.0
+Rail 02 1,410,0.0
+Rail 10 -1,412,0.0
+Rail 09 1,415,0.0
+Cabin 00,416,0.0
+Rail 02 -1,417,0.0
+Rail 09 -1,422,0.0
+Cabin 01,426,0.0
+Hanger 00,428,0.0
+Cabin 11,436,0.0
+Lock 00 -1,437,0.0
+Lock 00 1,437,0.0
+Hanger 01,438,0.0
+Cabin 02,446,0.0
+Lock 01 -1,447,0.0
+Lock 01 1,447,0.0
+Hanger 11,448,0.0
+Cabin 10,456,0.0
+Lock 11 -1,457,0.0
+Lock 11 1,457,0.0
+Hanger 02,458,0.0
+Cabin 03,466,0.0
+Lock 02 -1,467,0.0
+Lock 02 1,467,0.0
+Hanger 10,468,0.0
+Cabin 09,476,0.0
+Lock 10 -1,477,0.0
+Lock 10 1,477,0.0
+Hanger 03,478,0.0
+Cabin 04,486,0.0
+Lock 03 -1,487,0.0
+Lock 03 1,487,0.0
+Hanger 09,488,0.0
+Cabin 08,496,0.0
+Lock 09 -1,497,0.0
+Lock 09 1,497,0.0
+Hanger 04,498,0.0
+Cabin 06,506,0.0
+Lock 04 -1,507,0.0
+Lock 04 1,507,0.0
+Hanger 08,508,0.0
+Cabin 05,516,0.0
+Lock 08 -1,517,0.0
+Lock 08 1,517,0.0
+Hanger 06,518,0.0
+Cabin 07,526,0.0
+Lock 06 -1,527,0.0
+Lock 06 1,527,0.0
+Hanger 05,528,0.0
+Lock 05 -1,537,0.0
+Lock 05 1,537,0.0
+Hanger 07,538,0.0
+Lock 07 -1,547,0.0
+Lock 07 1,547,0.0

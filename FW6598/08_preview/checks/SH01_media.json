@@ -1,0 +1,64 @@
+{
+  "full": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "28.000000",
+    "nb_read_frames": "672",
+    "sha256": "5e113bf170d123b9fc5fb9c0488ad940a4d6c243677a9aa00a70859fa4b72612",
+    "bytes": 51550949,
+    "frame_pts_checked": 672,
+    "audio_streams": 0
+  },
+  "preview": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 960,
+    "height": 540,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "duration": "28.000000",
+    "nb_read_frames": "672",
+    "sha256": "837d2362d841201fc3112109cad065c3bcac947517071a7bd99f0bcb21a78e42",
+    "bytes": 5907619,
+    "frame_pts_checked": 672,
+    "audio_streams": 0
+  },
+  "monitoring": {
+    "frames": 672,
+    "uniform_or_blank": [],
+    "repeated_lowres_frames": [],
+    "peak_delta": 12.822591145833334,
+    "median_delta": 2.757595486111111,
+    "highest_change_frames": [
+      36,
+      35,
+      17,
+      93,
+      37,
+      92,
+      34,
+      67,
+      16,
+      68
+    ],
+    "range_mean": [
+      82.7421875,
+      198.39171006944446
+    ],
+    "method": "Every decoded frame, grayscale area samples 128 x 72. Differences are a review aid, not a geometric tolerance."
+  }
+}

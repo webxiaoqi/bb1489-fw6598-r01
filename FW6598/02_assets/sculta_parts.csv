@@ -1,0 +1,5 @@
+﻿obj,recipe,instances,vertices,faces,edges,boundary_or_winding_issues,span_x_m,span_y_m,span_z_m,obj_sha256,recipe_sha256
+02_assets/sculta/bearing.obj,02_assets/sculta/bearing.sculta,2,640,1088,1744,0,0.442,0.442,0.116,0805147cf107252694efcea2e24d36dca5f36f84eee6d25e91d22b4cfee3315b,e38264d6dcb3a400db0ea7dc754461290f82a11684f213ce2e4457fbb81b3ec6
+02_assets/sculta/flange.obj,02_assets/sculta/flange.sculta,2,1728,3552,5328,0,0.692,0.692,0.044,b0d92f6f29b603ffad3ea9198a853c6c9972639ad48d148ae2d4aca1416b22eb,8f50dea5a356b455be116ea3d43865d43dfdb0064e0b12e3d1ee9419d1637f43
+02_assets/sculta/hanger_boss.obj,02_assets/sculta/hanger_boss.sculta,24,456,768,1236,0,0.184,0.184,0.072,212a000df19e324fcad70a2643ca443fe0c6a81bd9030a4e402b9e772498aa2b,51f885c0cb2f5df853ded34b5d6c6f44631c4398beef0e6e0d193693c209845d
+02_assets/sculta/shoe.obj,02_assets/sculta/shoe.sculta,4,232,476,714,0,0.56,0.48,0.072,b1f0ead39005d67179d0d11bfa17878e06af06fce5f4efc3f82adf2da8ef741a,216ec57b27f494b631a2308a141ef424429ff9c7ec55795d0476169412c3cfeb

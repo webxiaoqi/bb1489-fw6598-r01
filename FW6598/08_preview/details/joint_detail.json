@@ -1,0 +1,218 @@
+{
+  "frame": 540,
+  "main_sha256": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "pivot_xyz": [
+    0.0,
+    0.0,
+    7.620999813079834
+  ],
+  "optics": "Orthographic camera offset only. Nearby trusses and adjacent cars hidden to reveal seated joint. No scale or position changes to retained geometry.",
+  "shown": [
+    "Cab 00",
+    "Canopy • crown",
+    "Canopy • eave",
+    "Door kick",
+    "Door kick.001",
+    "Door kick.002",
+    "Door kick.003",
+    "Fleet ID",
+    "Fleet ID.001",
+    "Fleet ID.002",
+    "Fleet ID.003",
+    "Fleet ID.004",
+    "Fleet ID.005",
+    "Fleet ID.006",
+    "Fleet ID.007",
+    "Fleet ID.008",
+    "Fleet ID.009",
+    "Fleet ID.010",
+    "Fleet ID.011",
+    "Fleet ID.012",
+    "Fleet ID.013",
+    "Fleet ID.014",
+    "Fleet ID.015",
+    "Flush handle",
+    "Flush handle.001",
+    "Flush handle.002",
+    "Flush handle.003",
+    "Hanger 00",
+    "Hanger fork",
+    "Hanger fork.001",
+    "Hanger fork.002",
+    "Hanger fork.003",
+    "ID • plate",
+    "ID • plate.001",
+    "Lit stud",
+    "Lit stud.001",
+    "Lock cap",
+    "Lock cap.001",
+    "Lock washer",
+    "Lock washer.001",
+    "Lower bead",
+    "Panorama glazing",
+    "Pin frame 00",
+    "Pin frame 00.001",
+    "Ridgeline",
+    "Side separator",
+    "Side separator.001",
+    "Sleeve ferrule",
+    "Sleeve ferrule.001",
+    "Split door",
+    "Split door.001",
+    "Suspension 00",
+    "Toe guard",
+    "Visor",
+    "Visor.001",
+    "Window post",
+    "Window post.001",
+    "Window post.002",
+    "Window post.003",
+    "Window sill"
+  ],
+  "measured_profiles": [
+    {
+      "name": "Hanger 00",
+      "axis_min_m": -0.5964999794960022,
+      "axis_max_m": 0.5964999794960022,
+      "radius_min_m": 0.043199835272023424,
+      "radius_max_m": 0.04400016098506509,
+      "origin_xyz_m": [
+        0.0,
+        0.0,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Suspension 00",
+      "axis_min_m": -0.14300000667572021,
+      "axis_max_m": 0.14300000667572021,
+      "radius_min_m": 0.04399982908808953,
+      "radius_max_m": 0.0730001523587521,
+      "origin_xyz_m": [
+        0.0,
+        0.0,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Sleeve ferrule",
+      "axis_min_m": -0.164000004529953,
+      "axis_max_m": -0.1419999897480011,
+      "radius_min_m": 0.043999836188157775,
+      "radius_max_m": 0.08500018321877771,
+      "origin_xyz_m": [
+        0.0,
+        -0.15299999713897705,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Sleeve ferrule.001",
+      "axis_min_m": 0.1419999897480011,
+      "axis_max_m": 0.164000004529953,
+      "radius_min_m": 0.043999836188157775,
+      "radius_max_m": 0.08500018321877771,
+      "origin_xyz_m": [
+        0.0,
+        0.15299999713897705,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Pin frame 00",
+      "axis_min_m": -0.5360000133514404,
+      "axis_max_m": -0.46399998664855957,
+      "radius_min_m": 0.04399958436661804,
+      "radius_max_m": 0.09200031906138348,
+      "origin_xyz_m": [
+        0.0,
+        -0.5,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Pin frame 00.001",
+      "axis_min_m": 0.46399998664855957,
+      "axis_max_m": 0.5360000133514404,
+      "radius_min_m": 0.04399958436661804,
+      "radius_max_m": 0.09200031906138348,
+      "origin_xyz_m": [
+        0.0,
+        0.5,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Lit stud",
+      "axis_min_m": -0.6059999465942383,
+      "axis_max_m": -0.593999981880188,
+      "radius_min_m": 0.034999847412109375,
+      "radius_max_m": 0.037000179290771484,
+      "origin_xyz_m": [
+        0.0,
+        -0.5999999642372131,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Lock cap",
+      "axis_min_m": -0.5849999785423279,
+      "axis_max_m": -0.5569999814033508,
+      "radius_min_m": 0.043999980902560694,
+      "radius_max_m": 0.05800008773803711,
+      "origin_xyz_m": [
+        0.0,
+        -0.5709999799728394,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Lock washer",
+      "axis_min_m": -0.5600000023841858,
+      "axis_max_m": -0.5359999537467957,
+      "radius_min_m": 0.043999980902560694,
+      "radius_max_m": 0.0730001523587521,
+      "origin_xyz_m": [
+        0.0,
+        -0.5479999780654907,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Lit stud.001",
+      "axis_min_m": 0.593999981880188,
+      "axis_max_m": 0.6059999465942383,
+      "radius_min_m": 0.034999847412109375,
+      "radius_max_m": 0.037000179290771484,
+      "origin_xyz_m": [
+        0.0,
+        0.5999999642372131,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Lock cap.001",
+      "axis_min_m": 0.5569999814033508,
+      "axis_max_m": 0.5849999785423279,
+      "radius_min_m": 0.043999980902560694,
+      "radius_max_m": 0.05800008773803711,
+      "origin_xyz_m": [
+        0.0,
+        0.5709999799728394,
+        7.620999813079834
+      ]
+    },
+    {
+      "name": "Lock washer.001",
+      "axis_min_m": 0.5359999537467957,
+      "axis_max_m": 0.5600000023841858,
+      "radius_min_m": 0.043999980902560694,
+      "radius_max_m": 0.0730001523587521,
+      "origin_xyz_m": [
+        0.0,
+        0.5479999780654907,
+        7.620999813079834
+      ]
+    }
+  ]
+}

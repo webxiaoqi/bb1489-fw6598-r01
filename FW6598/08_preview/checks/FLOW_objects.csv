@@ -1,0 +1,181 @@
+﻿object,type,parent,collection,data,materials,generated_asset,start,seated_by,animation_channels,keyframes,body,constraints,modifiers
+Axis • marker,MESH,,03   |   Test stand,Axis • marker,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Background,MESH,,03   |   Test stand,Background,Control room,,,,0,0,,0,
+Bench,MESH,,03   |   Test stand,Bench,Bench • petroleum enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Bench • graphite bed,MESH,,03   |   Test stand,Bench • graphite bed,Test vanes • dark,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Bench • inlay,MESH,,03   |   Test stand,Bench • inlay,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Bench • luminous rail,MESH,,03   |   Test stand,Bench • luminous rail,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Bench • luminous rail.001,MESH,,03   |   Test stand,Bench • luminous rail.001,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 00,MESH,Cabin 00,01   |   Production cabin 01,Cab 00,Cabin 01  •  Lacquer,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Cabin 00,EMPTY,,01   |   Production cabin 01,,,,394,416,0,0,,0,
+Cabin • watertight collision hull,MESH,,02   |   Boundary conditions,Closed cabin proxy,,,,,0,0,,0,FLUID
+Canopy • crown,MESH,Cabin 00,01   |   Production cabin 01,Canopy • crown,Cabin 01  •  Lacquer,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave,MESH,Cabin 00,01   |   Production cabin 01,Canopy • eave,01 • Warm porcelain,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 1 • bezel,MESH,,03   |   Test stand,Channel 1 • bezel,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 1 • index,MESH,,03   |   Test stand,Channel 1 • index,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 1 • lip,MESH,,03   |   Test stand,Channel 1 • lip,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 1 • nozzle,MESH,,03   |   Test stand,Channel 1 • nozzle,Test vanes • dark,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 2 • bezel,MESH,,03   |   Test stand,Channel 2 • bezel,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 2 • index,MESH,,03   |   Test stand,Channel 2 • index,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 2 • lip,MESH,,03   |   Test stand,Channel 2 • lip,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 2 • nozzle,MESH,,03   |   Test stand,Channel 2 • nozzle,Test vanes • dark,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 3 • bezel,MESH,,03   |   Test stand,Channel 3 • bezel,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 3 • index,MESH,,03   |   Test stand,Channel 3 • index,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 3 • lip,MESH,,03   |   Test stand,Channel 3 • lip,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 3 • nozzle,MESH,,03   |   Test stand,Channel 3 • nozzle,Test vanes • dark,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 4 • bezel,MESH,,03   |   Test stand,Channel 4 • bezel,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 4 • index,MESH,,03   |   Test stand,Channel 4 • index,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 4 • lip,MESH,,03   |   Test stand,Channel 4 • lip,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 4 • nozzle,MESH,,03   |   Test stand,Channel 4 • nozzle,Test vanes • dark,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 5 • bezel,MESH,,03   |   Test stand,Channel 5 • bezel,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 5 • index,MESH,,03   |   Test stand,Channel 5 • index,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 5 • lip,MESH,,03   |   Test stand,Channel 5 • lip,Inlet • pale cyan,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Channel 5 • nozzle,MESH,,03   |   Test stand,Channel 5 • nozzle,Test vanes • dark,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick,MESH,Cabin 00,01   |   Production cabin 01,Door kick,10 • Warm marker,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.001,MESH,Cabin 00,01   |   Production cabin 01,Door kick,10 • Warm marker,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.002,MESH,Cabin 00,01   |   Production cabin 01,Door kick,10 • Warm marker,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.003,MESH,Cabin 00,01   |   Production cabin 01,Door kick,10 • Warm marker,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Dynamometer • shaft,MESH,,03   |   Test stand,Dynamometer • shaft,Shaft,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+FLOW • aim,EMPTY,,04   |   Lights and camera,,,,,,0,0,,0,
+FLOW • travelling camera,CAMERA,,04   |   Lights and camera,Optical bench • 54 mm,,,,,3,9,,1,
+Fleet ID,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID,10 • Warm marker,,,,0,0,,0,
+Fleet ID.001,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.002,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.003,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.004,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID,10 • Warm marker,,,,0,0,,0,
+Fleet ID.005,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.006,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.007,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.008,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID,10 • Warm marker,,,,0,0,,0,
+Fleet ID.009,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.010,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.011,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.012,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID,10 • Warm marker,,,,0,0,,0,
+Fleet ID.013,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.014,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Fleet ID.015,MESH,Cabin 00,01   |   Production cabin 01,Fleet ID.001,10 • Warm marker,,,,0,0,,0,
+Floor,MESH,,03   |   Test stand,Floor,Control room,,,,0,0,,0,
+Flush handle,MESH,Cabin 00,01   |   Production cabin 01,Flush handle,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.001,MESH,Cabin 00,01   |   Production cabin 01,Flush handle,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.002,MESH,Cabin 00,01   |   Production cabin 01,Flush handle,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.003,MESH,Cabin 00,01   |   Production cabin 01,Flush handle,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Hanger fork,MESH,Cabin 00,01   |   Production cabin 01,Hanger fork,07 • Machined steel,,,,0,0,,0,
+Hanger fork.001,MESH,Cabin 00,01   |   Production cabin 01,Hanger fork,07 • Machined steel,,,,0,0,,0,
+Hanger fork.002,MESH,Cabin 00,01   |   Production cabin 01,Hanger fork,07 • Machined steel,,,,0,0,,0,
+Hanger fork.003,MESH,Cabin 00,01   |   Production cabin 01,Hanger fork,07 • Machined steel,,,,0,0,,0,
+ID • plate,MESH,Cabin 00,01   |   Production cabin 01,ID • plate,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.001,MESH,Cabin 00,01   |   Production cabin 01,ID • plate,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth,MESH,,03   |   Test stand,Index • tenth,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.001,MESH,,03   |   Test stand,Index • tenth.001,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.002,MESH,,03   |   Test stand,Index • tenth.002,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.003,MESH,,03   |   Test stand,Index • tenth.003,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.004,MESH,,03   |   Test stand,Index • tenth.004,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.005,MESH,,03   |   Test stand,Index • tenth.005,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.006,MESH,,03   |   Test stand,Index • tenth.006,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.007,MESH,,03   |   Test stand,Index • tenth.007,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.008,MESH,,03   |   Test stand,Index • tenth.008,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.009,MESH,,03   |   Test stand,Index • tenth.009,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.010,MESH,,03   |   Test stand,Index • tenth.010,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.011,MESH,,03   |   Test stand,Index • tenth.011,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.012,MESH,,03   |   Test stand,Index • tenth.012,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.013,MESH,,03   |   Test stand,Index • tenth.013,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.014,MESH,,03   |   Test stand,Index • tenth.014,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.015,MESH,,03   |   Test stand,Index • tenth.015,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.016,MESH,,03   |   Test stand,Index • tenth.016,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.017,MESH,,03   |   Test stand,Index • tenth.017,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.018,MESH,,03   |   Test stand,Index • tenth.018,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.019,MESH,,03   |   Test stand,Index • tenth.019,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.020,MESH,,03   |   Test stand,Index • tenth.020,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.021,MESH,,03   |   Test stand,Index • tenth.021,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.022,MESH,,03   |   Test stand,Index • tenth.022,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.023,MESH,,03   |   Test stand,Index • tenth.023,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.024,MESH,,03   |   Test stand,Index • tenth.024,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.025,MESH,,03   |   Test stand,Index • tenth.025,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.026,MESH,,03   |   Test stand,Index • tenth.026,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.027,MESH,,03   |   Test stand,Index • tenth.027,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.028,MESH,,03   |   Test stand,Index • tenth.028,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.029,MESH,,03   |   Test stand,Index • tenth.029,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.030,MESH,,03   |   Test stand,Index • tenth.030,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.031,MESH,,03   |   Test stand,Index • tenth.031,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.032,MESH,,03   |   Test stand,Index • tenth.032,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.033,MESH,,03   |   Test stand,Index • tenth.033,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.034,MESH,,03   |   Test stand,Index • tenth.034,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.035,MESH,,03   |   Test stand,Index • tenth.035,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.036,MESH,,03   |   Test stand,Index • tenth.036,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.037,MESH,,03   |   Test stand,Index • tenth.037,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.038,MESH,,03   |   Test stand,Index • tenth.038,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.039,MESH,,03   |   Test stand,Index • tenth.039,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.040,MESH,,03   |   Test stand,Index • tenth.040,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.041,MESH,,03   |   Test stand,Index • tenth.041,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.042,MESH,,03   |   Test stand,Index • tenth.042,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.043,MESH,,03   |   Test stand,Index • tenth.043,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.044,MESH,,03   |   Test stand,Index • tenth.044,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.045,MESH,,03   |   Test stand,Index • tenth.045,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.046,MESH,,03   |   Test stand,Index • tenth.046,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.047,MESH,,03   |   Test stand,Index • tenth.047,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.048,MESH,,03   |   Test stand,Index • tenth.048,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.049,MESH,,03   |   Test stand,Index • tenth.049,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.050,MESH,,03   |   Test stand,Index • tenth.050,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.051,MESH,,03   |   Test stand,Index • tenth.051,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.052,MESH,,03   |   Test stand,Index • tenth.052,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.053,MESH,,03   |   Test stand,Index • tenth.053,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.054,MESH,,03   |   Test stand,Index • tenth.054,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.055,MESH,,03   |   Test stand,Index • tenth.055,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.056,MESH,,03   |   Test stand,Index • tenth.056,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.057,MESH,,03   |   Test stand,Index • tenth.057,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.058,MESH,,03   |   Test stand,Index • tenth.058,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.059,MESH,,03   |   Test stand,Index • tenth.059,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.060,MESH,,03   |   Test stand,Index • tenth.060,Optical track,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.061,MESH,,03   |   Test stand,Index • tenth.061,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.062,MESH,,03   |   Test stand,Index • tenth.062,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.063,MESH,,03   |   Test stand,Index • tenth.063,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.064,MESH,,03   |   Test stand,Index • tenth.064,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.065,MESH,,03   |   Test stand,Index • tenth.065,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.066,MESH,,03   |   Test stand,Index • tenth.066,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.067,MESH,,03   |   Test stand,Index • tenth.067,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.068,MESH,,03   |   Test stand,Index • tenth.068,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.069,MESH,,03   |   Test stand,Index • tenth.069,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.070,MESH,,03   |   Test stand,Index • tenth.070,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.071,MESH,,03   |   Test stand,Index • tenth.071,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.072,MESH,,03   |   Test stand,Index • tenth.072,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.073,MESH,,03   |   Test stand,Index • tenth.073,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.074,MESH,,03   |   Test stand,Index • tenth.074,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.075,MESH,,03   |   Test stand,Index • tenth.075,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.076,MESH,,03   |   Test stand,Index • tenth.076,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.077,MESH,,03   |   Test stand,Index • tenth.077,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.078,MESH,,03   |   Test stand,Index • tenth.078,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.079,MESH,,03   |   Test stand,Index • tenth.079,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.080,MESH,,03   |   Test stand,Index • tenth.080,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Index • tenth.081,MESH,,03   |   Test stand,Index • tenth.081,Reference ring,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Kicker,LIGHT,,04   |   Lights and camera,Kicker,,,,,0,0,,0,
+Longitudinal assist • +X,EMPTY,,02   |   Boundary conditions,,,,,,0,0,,0,
+Lower bead,MESH,Cabin 00,01   |   Production cabin 01,Lower bead,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Manifold • inset,MESH,,03   |   Test stand,Manifold • inset,Shaft,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Manifold • upright,MESH,,03   |   Test stand,Manifold • upright,Bench • petroleum enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing,MESH,Cabin 00,01   |   Production cabin 01,Panorama glazing,09 • Smoked curved glazing,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Porcelain key,LIGHT,,04   |   Lights and camera,Porcelain key,,,,,0,0,,0,
+Rake • five parallel tracers,MESH,,02   |   Boundary conditions,Five slots,,,,,0,0,,0,FLUID
+Rear gantry,MESH,,03   |   Test stand,Rear gantry,Bench • petroleum enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Rear gantry • foot,MESH,,03   |   Test stand,Rear gantry • foot,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline,MESH,Cabin 00,01   |   Production cabin 01,Ridgeline,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator,MESH,Cabin 00,01   |   Production cabin 01,Side separator,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.001,MESH,Cabin 00,01   |   Production cabin 01,Side separator,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve ferrule,MESH,Cabin 00,01   |   Production cabin 01,Sleeve ferrule,04 • Lagoon enamel,,,,0,0,,0,
+Sleeve ferrule.001,MESH,Cabin 00,01   |   Production cabin 01,Sleeve ferrule,04 • Lagoon enamel,,,,0,0,,0,
+Solved gas • open section,MESH,,02   |   Boundary conditions,Solved gas • open section,Optical density • longitude tint,,,,0,0,,0,FLUID
+Split door,MESH,Cabin 00,01   |   Production cabin 01,Split door,07 • Machined steel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.001,MESH,Cabin 00,01   |   Production cabin 01,Split door,07 • Machined steel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Suspension 00,MESH,Cabin 00,01   |   Production cabin 01,Suspension 00,05 • Brushed champagne,,,,0,0,,0,
+Suspension • clamp,MESH,,03   |   Test stand,Suspension • clamp,Bench • petroleum enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Suspension • clamp.001,MESH,,03   |   Test stand,Suspension • clamp.001,Bench • petroleum enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Suspension • lock,MESH,,03   |   Test stand,Suspension • lock,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Suspension • lock.001,MESH,,03   |   Test stand,Suspension • lock.001,Tungsten brass,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard,MESH,Cabin 00,01   |   Production cabin 01,Toe guard,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor,MESH,Cabin 00,01   |   Production cabin 01,Visor,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.001,MESH,Cabin 00,01   |   Production cabin 01,Visor,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Window highlight,LIGHT,,04   |   Lights and camera,Window highlight,,,,,0,0,,0,
+Window post,MESH,Cabin 00,01   |   Production cabin 01,Window post,01 • Warm porcelain,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.001,MESH,Cabin 00,01   |   Production cabin 01,Window post,01 • Warm porcelain,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.002,MESH,Cabin 00,01   |   Production cabin 01,Window post,01 • Warm porcelain,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.003,MESH,Cabin 00,01   |   Production cabin 01,Window post,01 • Warm porcelain,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill,MESH,Cabin 00,01   |   Production cabin 01,Window sill,01 • Warm porcelain,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"

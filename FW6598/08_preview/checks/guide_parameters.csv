@@ -1,0 +1,5 @@
+﻿guide,type,body_1,body_2,axis_x,axis_y,axis_z,limit_travel,enabled,disable_contact,breaking,override_solver,solver_iterations
+Guide • Shoe • RF,SLIDER,Boarding platform,Shoe • RF,-4.371138828673793e-08,0.0,1.0,False,True,False,False,True,64
+Guide • Shoe • LF,SLIDER,Boarding platform,Shoe • LF,-4.371138828673793e-08,0.0,1.0,False,True,False,False,True,64
+Guide • Shoe • LB,SLIDER,Boarding platform,Shoe • LB,-4.371138828673793e-08,0.0,1.0,False,True,False,False,True,64
+Guide • Shoe • RB,SLIDER,Boarding platform,Shoe • RB,-4.371138828673793e-08,0.0,1.0,False,True,False,False,True,64

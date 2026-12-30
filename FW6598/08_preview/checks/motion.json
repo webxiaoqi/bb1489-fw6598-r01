@@ -1,0 +1,33 @@
+{
+  "blender": "5.3.1",
+  "main_sha256": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "frames": 672,
+  "animated_arrivals": 149,
+  "checked_placements": 149,
+  "camera_count": 1,
+  "rotation_deg": 60.000001669652114,
+  "mesh_count": 1716,
+  "shaft_contact_checks": 2532,
+  "max_offset": 9.610960183499514e-07,
+  "max_axis_misalignment": 4.3711389488825746e-08,
+  "max_gap": 1.021739354234441e-08,
+  "min_overlap": 0.13899999856948853,
+  "cabin_checks": 1596,
+  "level_error": 2.9802318834981422e-08,
+  "deck_trim_z": 0.3264999985694885,
+  "minimum_above_base": 0.16549996733665467,
+  "minimum_above_trim": 0.13899996876716614,
+  "closest_pivots": 1.5839711293373433,
+  "assembly_envelope_candidates": 0,
+  "arrivals_visible_at_first_key": 0,
+  "camera_jump_alerts": [],
+  "full_view_min_margins": [
+    0.30299946665763855,
+    0.30301952362060547,
+    0.046979743987321854,
+    0.06700330972671509
+  ],
+  "isolated_copy": true,
+  "missing_paths": 0,
+  "scope": "Integer frame cylindrical mating surfaces, landing heights, upright and camera bounds. Envelope flags are candidates only. Not a general engineering certification."
+}

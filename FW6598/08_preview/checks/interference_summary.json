@@ -1,0 +1,83 @@
+{
+  "source": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "evaluated_assembly_groups": 150,
+  "screening": "Evaluated mesh surface triangle contacts at integer frames. Compare approaching groups with groups already present. During the drive, check rotor vs stationary parts and leveled cabins vs rotor. Intended joints remain. Not a continuous swept-volume or structural analysis.",
+  "assembly_range": [
+    1,
+    554
+  ],
+  "assembly_groups_touching_during_entry": 270,
+  "entry_surface_pair_not_present_at_seat": 0,
+  "drive_range": [
+    555,
+    672
+  ],
+  "drive_expected_contact_pairs": [
+    [
+      "Axle",
+      "Hub front"
+    ],
+    [
+      "Axle",
+      "Rotor finishing -1"
+    ],
+    [
+      "Axle",
+      "Hub back"
+    ],
+    [
+      "Axle",
+      "Rotor finishing 1"
+    ],
+    [
+      "Hanger 00",
+      "Cabin 00"
+    ],
+    [
+      "Hanger 01",
+      "Cabin 01"
+    ],
+    [
+      "Hanger 11",
+      "Cabin 11"
+    ],
+    [
+      "Hanger 02",
+      "Cabin 02"
+    ],
+    [
+      "Hanger 10",
+      "Cabin 10"
+    ],
+    [
+      "Hanger 03",
+      "Cabin 03"
+    ],
+    [
+      "Hanger 09",
+      "Cabin 09"
+    ],
+    [
+      "Hanger 04",
+      "Cabin 04"
+    ],
+    [
+      "Hanger 08",
+      "Cabin 08"
+    ],
+    [
+      "Hanger 06",
+      "Cabin 06"
+    ],
+    [
+      "Hanger 05",
+      "Cabin 05"
+    ],
+    [
+      "Hanger 07",
+      "Cabin 07"
+    ]
+  ],
+  "contact_checks_per_drive_pair": 118,
+  "new_drive_surfaces": 0
+}

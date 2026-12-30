@@ -1,0 +1,100 @@
+{
+  "tag": "SH01",
+  "source": "01_project/FW6598.blend",
+  "sha256": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "version": "5.3.1",
+  "scene": "01  |  TWELVE     Assembly • 28 s",
+  "frames": [
+    1,
+    672
+  ],
+  "seconds": 28.0,
+  "frame_rate": 24,
+  "unit": "METRIC",
+  "unit_scale": 1.0,
+  "camera": "Camera • SH01",
+  "camera_keys": [
+    [
+      "location",
+      0,
+      22
+    ],
+    [
+      "location",
+      1,
+      22
+    ],
+    [
+      "location",
+      2,
+      22
+    ]
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "size_percent": 100,
+  "engine": "CYCLES",
+  "device": "CPU",
+  "samples": 8,
+  "max_bounces": 3,
+  "adaptive_threshold": 0.054999999701976776,
+  "minimum_samples": 4,
+  "denoiser": "OPENIMAGEDENOISE",
+  "prefilter": "ACCURATE",
+  "render_path": "//../04_render/SH01/FW_",
+  "format": "PNG",
+  "channels": "RGB",
+  "depth": 16,
+  "display": "sRGB",
+  "view": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": -0.3199999928474426,
+  "gamma": 1.0,
+  "object_count": 1838,
+  "mesh_instances": 1716,
+  "geometry_blocks": 179,
+  "armature_count": 1,
+  "keyframes": 11181,
+  "constraints": 14,
+  "materials": 23,
+  "stored_paths": [],
+  "libraries": 0,
+  "external_fonts": [],
+  "orphan_counts": {
+    "meshes": 0,
+    "materials": 0,
+    "actions": 0,
+    "armatures": 0,
+    "objects": 0,
+    "cameras": 0,
+    "lights": 0,
+    "curves": 0,
+    "collections": 0,
+    "node_groups": 0,
+    "texts": 0
+  },
+  "mesh_validation_repairs": [],
+  "missing_materials": [],
+  "required_addons": [],
+  "auto_execution_required": false,
+  "sculta_instances_by_asset": {
+    "02_assets/sculta/shoe.obj": 4,
+    "02_assets/sculta/bearing.obj": 2,
+    "02_assets/sculta/flange.obj": 2,
+    "02_assets/sculta/hanger_boss.obj": 24
+  },
+  "rigid_cache": [
+    1,
+    672
+  ],
+  "pilot": "RIG • Turntable / DRIVE / rotation_euler[1]",
+  "probe": {
+    "requested_deg": 11,
+    "wheel_delta_deg": 10.999999167738025,
+    "cabins": 12,
+    "max_pivot_error_deg": 1.2785093021605576e-05,
+    "world_up_error": 0.0
+  }
+}

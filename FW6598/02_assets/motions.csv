@@ -1,0 +1,150 @@
+﻿assembly,parent,start,seated_by,seat_local_x_m,seat_local_y_m,seat_local_z_m,motion,interface,solver,constraints
+Shoe • RF,,1,23,1.899999976158142,-0.8999999761581421,0.335999995470047,"Bullet active / free Z, guided XY and rotations",Boarding platform,Bullet only,0
+Stud • RF.1,,17,33,2.11299991607666,-0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RF,No dynamic mass or fluid modifier on this part,0
+Stud • RF.2,,20,36,1.687000036239624,-0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RF,No dynamic mass or fluid modifier on this part,0
+Stud • RF.3,,23,39,2.11299991607666,-1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RF,No dynamic mass or fluid modifier on this part,0
+Stud • RF.4,,26,42,1.687000036239624,-1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RF,No dynamic mass or fluid modifier on this part,0
+Trestle • RF,,39,73,0.0,0.0,0.0,Prescribed / seat saddle at foot,Shoe • RF,No dynamic mass or fluid modifier on this part,0
+Shoe • LF,,7,29,-1.899999976158142,-0.8999999761581421,0.335999995470047,"Bullet active / free Z, guided XY and rotations",Boarding platform,Bullet only,0
+Stud • LF.1,,23,39,-1.687000036239624,-0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LF,No dynamic mass or fluid modifier on this part,0
+Stud • LF.2,,26,42,-2.11299991607666,-0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LF,No dynamic mass or fluid modifier on this part,0
+Stud • LF.3,,29,45,-1.687000036239624,-1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LF,No dynamic mass or fluid modifier on this part,0
+Stud • LF.4,,32,48,-2.11299991607666,-1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LF,No dynamic mass or fluid modifier on this part,0
+Trestle • LF,,52,86,0.0,0.0,0.0,Prescribed / seat saddle at foot,Shoe • LF,No dynamic mass or fluid modifier on this part,0
+Shoe • LB,,13,35,-1.899999976158142,0.8999999761581421,0.335999995470047,"Bullet active / free Z, guided XY and rotations",Boarding platform,Bullet only,0
+Stud • LB.1,,29,45,-1.687000036239624,1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LB,No dynamic mass or fluid modifier on this part,0
+Stud • LB.2,,32,48,-2.11299991607666,1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LB,No dynamic mass or fluid modifier on this part,0
+Stud • LB.3,,35,51,-1.687000036239624,0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LB,No dynamic mass or fluid modifier on this part,0
+Stud • LB.4,,38,54,-2.11299991607666,0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • LB,No dynamic mass or fluid modifier on this part,0
+Trestle • LB,,65,99,0.0,0.0,0.0,Prescribed / seat saddle at foot,Shoe • LB,No dynamic mass or fluid modifier on this part,0
+Shoe • RB,,19,41,1.899999976158142,0.8999999761581421,0.335999995470047,"Bullet active / free Z, guided XY and rotations",Boarding platform,Bullet only,0
+Stud • RB.1,,35,51,2.11299991607666,1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RB,No dynamic mass or fluid modifier on this part,0
+Stud • RB.2,,38,54,1.687000036239624,1.069000005722046,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RB,No dynamic mass or fluid modifier on this part,0
+Stud • RB.3,,41,57,2.11299991607666,0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RB,No dynamic mass or fluid modifier on this part,0
+Stud • RB.4,,44,60,1.687000036239624,0.7310000061988831,0.36899998784065247,"Prescribed / guided Z, turn Z",Anchor holes in Shoe • RB,No dynamic mass or fluid modifier on this part,0
+Trestle • RB,,78,112,0.0,0.0,0.0,Prescribed / seat saddle at foot,Shoe • RB,No dynamic mass or fluid modifier on this part,0
+Crosshead 0,,75,117,0.0,-0.8999999761581421,0.8799999952316284,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace,,79,118,-0.6524984836578369,-0.8999999761581421,1.2000000476837158,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.001,,79,118,0.6524984836578369,-0.8999999761581421,1.2000000476837158,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Crosshead 1,,84,126,0.0,-0.8999999761581421,1.940000057220459,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.002,,88,127,-0.41119447350502014,-0.8999999761581421,2.259999990463257,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.003,,88,127,0.41119447350502014,-0.8999999761581421,2.259999990463257,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Crosshead 2,,93,135,0.0,-0.8999999761581421,3.1700000762939453,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.004,,97,136,-0.13119076192378998,-0.8999999761581421,3.490000009536743,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.005,,97,136,0.13119076192378998,-0.8999999761581421,3.490000009536743,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Bearing case -1,,131,166,0.0,-0.8999999761581421,4.560999870300293,Prescribed / stationary after seating,Trestle pair and axle,No dynamic mass or fluid modifier on this part,0
+Crosshead 0.001,,81,123,0.0,0.8999999761581421,0.8799999952316284,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.006,,85,124,-0.6524984836578369,0.8999999761581421,1.2000000476837158,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.007,,85,124,0.6524984836578369,0.8999999761581421,1.2000000476837158,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Crosshead 1.001,,90,132,0.0,0.8999999761581421,1.940000057220459,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.008,,94,133,-0.41119447350502014,0.8999999761581421,2.259999990463257,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.009,,94,133,0.41119447350502014,0.8999999761581421,2.259999990463257,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Crosshead 2.001,,99,141,0.0,0.8999999761581421,3.1700000762939453,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.010,,103,142,-0.13119076192378998,0.8999999761581421,3.490000009536743,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Cross-brace.011,,103,142,0.13119076192378998,0.8999999761581421,3.490000009536743,Prescribed / truss bracing,Trestle pairs,No dynamic mass or fluid modifier on this part,0
+Bearing case 1,,137,172,0.0,0.8999999761581421,4.560999870300293,Prescribed / stationary after seating,Trestle pair and axle,No dynamic mass or fluid modifier on this part,0
+Axle,,179,202,0.0,0.0,4.560999870300293,"Prescribed / Y insertion, stationary shaft",Two journal bearings and front/rear hubs,No dynamic mass or fluid modifier on this part,0
+Hub front,Wheel,157,205,0.0,-0.5,0.0,Prescribed / Y insertion then rotation about Y,Axle,No dynamic mass or fluid modifier on this part,0
+Rotor flange,Wheel,157,205,0.0,-0.5914999842643738,0.0,Prescribed approach / follows wheel,Axle journal and hub cluster,No dynamic mass or fluid modifier on this part,0
+Rotor finishing -1,Wheel,157,205,0.0,-0.621999979019165,0.0,Prescribed approach / follows wheel,Axle journal and hub cluster,No dynamic mass or fluid modifier on this part,0
+Drive medallion -1,Wheel,221,244,0.0,-1.1799999475479126,0.0,Prescribed approach / follows wheel,Axle journal and hub cluster,No dynamic mass or fluid modifier on this part,0
+Hub back,Wheel,157,205,0.0,0.5,0.0,Prescribed / Y insertion then rotation about Y,Axle,No dynamic mass or fluid modifier on this part,0
+Rotor flange.001,Wheel,157,205,0.0,0.5914999842643738,0.0,Prescribed approach / follows wheel,Axle journal and hub cluster,No dynamic mass or fluid modifier on this part,0
+Rotor finishing 1,Wheel,157,205,0.0,0.621999979019165,0.0,Prescribed approach / follows wheel,Axle journal and hub cluster,No dynamic mass or fluid modifier on this part,0
+Drive medallion 1,Wheel,208,228,0.0,1.1799999475479126,0.0,Prescribed approach / follows wheel,Axle journal and hub cluster,No dynamic mass or fluid modifier on this part,0
+Spar 00 -1,Wheel,307,336,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 00 1,Wheel,303,332,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 01 -1,Wheel,300,329,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 01 1,Wheel,296,325,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 02 -1,Wheel,286,315,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 02 1,Wheel,282,311,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 03 -1,Wheel,272,301,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 03 1,Wheel,268,297,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 04 -1,Wheel,258,287,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 04 1,Wheel,254,283,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 05 -1,Wheel,244,273,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 05 1,Wheel,240,269,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 06 -1,Wheel,230,259,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 06 1,Wheel,226,255,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 07 -1,Wheel,237,266,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 07 1,Wheel,233,262,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 08 -1,Wheel,251,280,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 08 1,Wheel,247,276,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 09 -1,Wheel,265,294,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 09 1,Wheel,261,290,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 10 -1,Wheel,279,308,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 10 1,Wheel,275,304,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 11 -1,Wheel,293,322,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Spar 11 1,Wheel,289,318,0.0,0.0,0.0,Prescribed radial assembly / follows wheel,Hub to formed rail,No dynamic mass or fluid modifier on this part,0
+Rail 00 -1,Wheel,371,397,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 00 1,Wheel,364,390,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 01 -1,Wheel,381,407,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 01 1,Wheel,374,400,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 02 -1,Wheel,391,417,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 02 1,Wheel,384,410,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 03 -1,Wheel,361,387,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 03 1,Wheel,354,380,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 04 -1,Wheel,351,377,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 04 1,Wheel,344,370,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 05 -1,Wheel,341,367,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 05 1,Wheel,334,360,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 06 -1,Wheel,346,372,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 06 1,Wheel,339,365,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 07 -1,Wheel,356,382,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 07 1,Wheel,349,375,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 08 -1,Wheel,366,392,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 08 1,Wheel,359,385,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 09 -1,Wheel,396,422,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 09 1,Wheel,389,415,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 10 -1,Wheel,386,412,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 10 1,Wheel,379,405,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 11 -1,Wheel,376,402,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Rail 11 1,Wheel,369,395,0.0,0.0,0.0,Prescribed sector insertion / follows wheel,Spar and hanger,No dynamic mass or fluid modifier on this part,0
+Cabin 00,Wheel,394,416,0.0,0.0,3.059999942779541,"Prescribed approach, constrained local -Y angle after engagement",Hanger 00,No dynamic mass or fluid modifier on this part,1
+Hanger 00,Wheel,399,428,0.0,0.0,3.059999942779541,Prescribed / Y insertion then rotation with wheel,Suspension 00,No dynamic mass or fluid modifier on this part,0
+Lock 00 -1,Wheel,408,437,0.0,-0.5479999780654907,3.059999942779541,Prescribed / paired retaining collars,Hanger 00,No dynamic mass or fluid modifier on this part,0
+Lock 00 1,Wheel,408,437,0.0,0.5479999780654907,3.059999942779541,Prescribed / paired retaining collars,Hanger 00,No dynamic mass or fluid modifier on this part,0
+Cabin 01,Wheel,404,426,1.5299999713897705,0.0,2.6500377655029297,"Prescribed approach, constrained local -Y angle after engagement",Hanger 01,No dynamic mass or fluid modifier on this part,1
+Hanger 01,Wheel,409,438,1.5299999713897705,0.0,2.6500377655029297,Prescribed / Y insertion then rotation with wheel,Suspension 01,No dynamic mass or fluid modifier on this part,0
+Lock 01 -1,Wheel,418,447,1.5299999713897705,-0.5479999780654907,2.6500377655029297,Prescribed / paired retaining collars,Hanger 01,No dynamic mass or fluid modifier on this part,0
+Lock 01 1,Wheel,418,447,1.5299999713897705,0.5479999780654907,2.6500377655029297,Prescribed / paired retaining collars,Hanger 01,No dynamic mass or fluid modifier on this part,0
+Cabin 11,Wheel,414,436,-1.5299999713897705,0.0,2.6500377655029297,"Prescribed approach, constrained local -Y angle after engagement",Hanger 11,No dynamic mass or fluid modifier on this part,1
+Hanger 11,Wheel,419,448,-1.5299999713897705,0.0,2.6500377655029297,Prescribed / Y insertion then rotation with wheel,Suspension 11,No dynamic mass or fluid modifier on this part,0
+Lock 11 -1,Wheel,428,457,-1.5299999713897705,-0.5479999780654907,2.6500377655029297,Prescribed / paired retaining collars,Hanger 11,No dynamic mass or fluid modifier on this part,0
+Lock 11 1,Wheel,428,457,-1.5299999713897705,0.5479999780654907,2.6500377655029297,Prescribed / paired retaining collars,Hanger 11,No dynamic mass or fluid modifier on this part,0
+Cabin 02,Wheel,424,446,2.6500377655029297,0.0,1.5299999713897705,"Prescribed approach, constrained local -Y angle after engagement",Hanger 02,No dynamic mass or fluid modifier on this part,1
+Hanger 02,Wheel,429,458,2.6500377655029297,0.0,1.5299999713897705,Prescribed / Y insertion then rotation with wheel,Suspension 02,No dynamic mass or fluid modifier on this part,0
+Lock 02 -1,Wheel,438,467,2.6500377655029297,-0.5479999780654907,1.5299999713897705,Prescribed / paired retaining collars,Hanger 02,No dynamic mass or fluid modifier on this part,0
+Lock 02 1,Wheel,438,467,2.6500377655029297,0.5479999780654907,1.5299999713897705,Prescribed / paired retaining collars,Hanger 02,No dynamic mass or fluid modifier on this part,0
+Cabin 10,Wheel,434,456,-2.6500377655029297,0.0,1.5299999713897705,"Prescribed approach, constrained local -Y angle after engagement",Hanger 10,No dynamic mass or fluid modifier on this part,1
+Hanger 10,Wheel,439,468,-2.6500377655029297,0.0,1.5299999713897705,Prescribed / Y insertion then rotation with wheel,Suspension 10,No dynamic mass or fluid modifier on this part,0
+Lock 10 -1,Wheel,448,477,-2.6500377655029297,-0.5479999780654907,1.5299999713897705,Prescribed / paired retaining collars,Hanger 10,No dynamic mass or fluid modifier on this part,0
+Lock 10 1,Wheel,448,477,-2.6500377655029297,0.5479999780654907,1.5299999713897705,Prescribed / paired retaining collars,Hanger 10,No dynamic mass or fluid modifier on this part,0
+Cabin 03,Wheel,444,466,3.059999942779541,0.0,1.873709538871519e-16,"Prescribed approach, constrained local -Y angle after engagement",Hanger 03,No dynamic mass or fluid modifier on this part,1
+Hanger 03,Wheel,449,478,3.059999942779541,0.0,1.873709538871519e-16,Prescribed / Y insertion then rotation with wheel,Suspension 03,No dynamic mass or fluid modifier on this part,0
+Lock 03 -1,Wheel,458,487,3.059999942779541,-0.5479999780654907,1.873709538871519e-16,Prescribed / paired retaining collars,Hanger 03,No dynamic mass or fluid modifier on this part,0
+Lock 03 1,Wheel,458,487,3.059999942779541,0.5479999780654907,1.873709538871519e-16,Prescribed / paired retaining collars,Hanger 03,No dynamic mass or fluid modifier on this part,0
+Cabin 09,Wheel,454,476,-3.059999942779541,0.0,-5.621128748963455e-16,"Prescribed approach, constrained local -Y angle after engagement",Hanger 09,No dynamic mass or fluid modifier on this part,1
+Hanger 09,Wheel,459,488,-3.059999942779541,0.0,-5.621128748963455e-16,Prescribed / Y insertion then rotation with wheel,Suspension 09,No dynamic mass or fluid modifier on this part,0
+Lock 09 -1,Wheel,468,497,-3.059999942779541,-0.5479999780654907,-5.621128748963455e-16,Prescribed / paired retaining collars,Hanger 09,No dynamic mass or fluid modifier on this part,0
+Lock 09 1,Wheel,468,497,-3.059999942779541,0.5479999780654907,-5.621128748963455e-16,Prescribed / paired retaining collars,Hanger 09,No dynamic mass or fluid modifier on this part,0
+Cabin 04,Wheel,464,486,2.6500377655029297,0.0,-1.5299999713897705,"Prescribed approach, constrained local -Y angle after engagement",Hanger 04,No dynamic mass or fluid modifier on this part,1
+Hanger 04,Wheel,469,498,2.6500377655029297,0.0,-1.5299999713897705,Prescribed / Y insertion then rotation with wheel,Suspension 04,No dynamic mass or fluid modifier on this part,0
+Lock 04 -1,Wheel,478,507,2.6500377655029297,-0.5479999780654907,-1.5299999713897705,Prescribed / paired retaining collars,Hanger 04,No dynamic mass or fluid modifier on this part,0
+Lock 04 1,Wheel,478,507,2.6500377655029297,0.5479999780654907,-1.5299999713897705,Prescribed / paired retaining collars,Hanger 04,No dynamic mass or fluid modifier on this part,0
+Cabin 08,Wheel,474,496,-2.6500377655029297,0.0,-1.5299999713897705,"Prescribed approach, constrained local -Y angle after engagement",Hanger 08,No dynamic mass or fluid modifier on this part,1
+Hanger 08,Wheel,479,508,-2.6500377655029297,0.0,-1.5299999713897705,Prescribed / Y insertion then rotation with wheel,Suspension 08,No dynamic mass or fluid modifier on this part,0
+Lock 08 -1,Wheel,488,517,-2.6500377655029297,-0.5479999780654907,-1.5299999713897705,Prescribed / paired retaining collars,Hanger 08,No dynamic mass or fluid modifier on this part,0
+Lock 08 1,Wheel,488,517,-2.6500377655029297,0.5479999780654907,-1.5299999713897705,Prescribed / paired retaining collars,Hanger 08,No dynamic mass or fluid modifier on this part,0
+Cabin 06,Wheel,484,506,3.747419077743038e-16,0.0,-3.059999942779541,"Prescribed approach, constrained local -Y angle after engagement",Hanger 06,No dynamic mass or fluid modifier on this part,1
+Hanger 06,Wheel,489,518,3.747419077743038e-16,0.0,-3.059999942779541,Prescribed / Y insertion then rotation with wheel,Suspension 06,No dynamic mass or fluid modifier on this part,0
+Lock 06 -1,Wheel,498,527,3.747419077743038e-16,-0.5479999780654907,-3.059999942779541,Prescribed / paired retaining collars,Hanger 06,No dynamic mass or fluid modifier on this part,0
+Lock 06 1,Wheel,498,527,3.747419077743038e-16,0.5479999780654907,-3.059999942779541,Prescribed / paired retaining collars,Hanger 06,No dynamic mass or fluid modifier on this part,0
+Cabin 05,Wheel,494,516,1.5299999713897705,0.0,-2.6500377655029297,"Prescribed approach, constrained local -Y angle after engagement",Hanger 05,No dynamic mass or fluid modifier on this part,1
+Hanger 05,Wheel,499,528,1.5299999713897705,0.0,-2.6500377655029297,Prescribed / Y insertion then rotation with wheel,Suspension 05,No dynamic mass or fluid modifier on this part,0
+Lock 05 -1,Wheel,508,537,1.5299999713897705,-0.5479999780654907,-2.6500377655029297,Prescribed / paired retaining collars,Hanger 05,No dynamic mass or fluid modifier on this part,0
+Lock 05 1,Wheel,508,537,1.5299999713897705,0.5479999780654907,-2.6500377655029297,Prescribed / paired retaining collars,Hanger 05,No dynamic mass or fluid modifier on this part,0
+Cabin 07,Wheel,504,526,-1.5299999713897705,0.0,-2.6500377655029297,"Prescribed approach, constrained local -Y angle after engagement",Hanger 07,No dynamic mass or fluid modifier on this part,1
+Hanger 07,Wheel,509,538,-1.5299999713897705,0.0,-2.6500377655029297,Prescribed / Y insertion then rotation with wheel,Suspension 07,No dynamic mass or fluid modifier on this part,0
+Lock 07 -1,Wheel,518,547,-1.5299999713897705,-0.5479999780654907,-2.6500377655029297,Prescribed / paired retaining collars,Hanger 07,No dynamic mass or fluid modifier on this part,0
+Lock 07 1,Wheel,518,547,-1.5299999713897705,0.5479999780654907,-2.6500377655029297,Prescribed / paired retaining collars,Hanger 07,No dynamic mass or fluid modifier on this part,0

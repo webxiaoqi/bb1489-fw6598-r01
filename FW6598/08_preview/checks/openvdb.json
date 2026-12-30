@@ -1,0 +1,48 @@
+{
+  "vdb_files": 96,
+  "grids_read": 480,
+  "fields": [
+    "density",
+    "flame",
+    "shadow",
+    "temperature",
+    "velocity"
+  ],
+  "density_resolution": [
+    112,
+    48,
+    56
+  ],
+  "exact_f32_density_matches": 96,
+  "max_sum_error": 0.0,
+  "numeric_checks": "All five fields read. All sampled components finite. Nonzero velocity samples in all 96 frames.",
+  "global_metadata_entries": 0,
+  "grid_metadata_keys": [
+    "class",
+    "file_base_resolution",
+    "file_bbox_max",
+    "file_bbox_min",
+    "file_compression",
+    "file_mem_bytes",
+    "file_voxel_count",
+    "file_voxel_size",
+    "is_saved_as_half_float",
+    "name"
+  ],
+  "text_grid_metadata": {
+    "class": [
+      "fog volume",
+      "staggered"
+    ],
+    "file_compression": [
+      "blosc"
+    ],
+    "name": [
+      "density",
+      "flame",
+      "shadow",
+      "temperature",
+      "velocity"
+    ]
+  }
+}

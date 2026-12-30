@@ -1,0 +1,15 @@
+﻿part,constraint,type,target,bone,owner_space,target_space,Y,invert_Y
+Cabin 00,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 01,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 02,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 03,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 04,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 05,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 06,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 07,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 08,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 09,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 10,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Cabin 11,Local Y • compensate,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,True
+Camera • SH01,Track To,TRACK_TO,Gaze • SH01,,WORLD,WORLD,,
+Wheel,Local Y • drive,COPY_ROTATION,RIG • Turntable,DRIVE,LOCAL,LOCAL,True,False

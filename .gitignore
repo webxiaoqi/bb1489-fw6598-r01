@@ -1,0 +1,26 @@
+# Keep local content and private records outside the versioned project.
+*.[pP][dD][fF]
+*.doc
+*.docx
+*.pfx
+*.pem
+*.key
+*.zip
+*.zip.[0-9][0-9][0-9]
+*.part
+*.assembling
+*.blend[0-9]*
+*.pyc
+__pycache__/
+.env*
+/FW6598/04_render/
+/FW6598/09_rights/
+/output/
+/delivery/
+/review/
+/checks/
+/qa/
+/logs/
+/tmp/
+/packages/
+/restore/

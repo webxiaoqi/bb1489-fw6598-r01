@@ -1,0 +1,54 @@
+{
+  "version": "5.3.1",
+  "scene": "01  |  TWELVE     Assembly • 28 s",
+  "sha256": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "units": "1 BU = 1 m",
+  "fps": 24,
+  "gravity": [
+    0.0,
+    0.0,
+    -9.8100004196167
+  ],
+  "world_substeps_per_frame": 32,
+  "world_solver_iterations": 48,
+  "time_scale": 1.0,
+  "split_impulse": false,
+  "embedded": true,
+  "baked": true,
+  "cache": [
+    1,
+    672
+  ],
+  "cached_bodies": 4,
+  "static_bodies": 1,
+  "sliders": 4,
+  "scope": "Guided, gravity-driven seating on the platform. Box hulls use the visible bearing planes. No threads, torque, fastener strength or passenger safety predictions.",
+  "rows": 2688,
+  "seated_within_10um_from": {
+    "Shoe • RF": 22,
+    "Shoe • LF": 28,
+    "Shoe • LB": 34,
+    "Shoe • RB": 41
+  },
+  "plane_z": 0.30000001192092896,
+  "max_abs_final_gap_m": 5.960464477539063e-08,
+  "minimum_sampled_contact_gap_by_shoe_m": [
+    -4.798173904418945e-05,
+    -4.798173904418945e-05,
+    -4.798173904418945e-05,
+    -4.798173904418945e-05
+  ],
+  "maximum_lateral_drift_m": 0.0,
+  "maximum_vertical_error": 0.0,
+  "control": {
+    "intervention": "gravity off, identical parts and slides",
+    "frames": [
+      1,
+      50
+    ],
+    "readings": 200,
+    "min_final_delta_m": 2.339999884366989,
+    "rebake_readings": 2688,
+    "rebake_peak_coordinate_error_m": 0.0
+  }
+}

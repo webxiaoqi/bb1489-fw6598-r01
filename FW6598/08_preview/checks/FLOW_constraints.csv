@@ -1,0 +1,2 @@
+﻿part,constraint,type,target,bone,owner_space,target_space,Y,invert_Y
+FLOW • travelling camera,Track To,TRACK_TO,FLOW • aim,,WORLD,WORLD,,

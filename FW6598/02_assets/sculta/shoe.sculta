@@ -1,0 +1,1 @@
+shoe = box(.56,.48,.072) | bevel(vertical,.042,segs=4) | cut([cyl(.023,.24,segs=24,at=(.213*(1-2*(i%2)),.169*(1-2*(i//2)),0)) for i in range(4)])

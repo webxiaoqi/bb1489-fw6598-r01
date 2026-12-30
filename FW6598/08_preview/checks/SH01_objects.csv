@@ -1,0 +1,1839 @@
+﻿object,type,parent,collection,data,materials,generated_asset,start,seated_by,animation_channels,keyframes,body,constraints,modifiers
+Alignment marks,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.001,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.002,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.003,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.004,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.005,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.006,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.007,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.008,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.009,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.010,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.011,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.012,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.013,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.014,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.015,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.016,MESH,,01   |   Boarding platform,Alignment marks.001,04 • Lagoon enamel,,,,0,0,,0,
+Alignment marks.017,MESH,,01   |   Boarding platform,Alignment marks,04 • Lagoon enamel,,,,0,0,,0,
+Alignment stripe,MESH,,01   |   Boarding platform,Alignment stripe,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.001,MESH,,01   |   Boarding platform,Alignment stripe,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.002,MESH,,01   |   Boarding platform,Alignment stripe,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.003,MESH,,01   |   Boarding platform,Alignment stripe,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.004,MESH,,01   |   Boarding platform,Alignment stripe,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.005,MESH,,01   |   Boarding platform,Alignment stripe,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.006,MESH,,01   |   Boarding platform,Alignment stripe,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Alignment stripe.007,MESH,,01   |   Boarding platform,Alignment stripe,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Anchor stem,MESH,Stud • RF.1,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.001,MESH,Stud • RF.2,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.002,MESH,Stud • RF.3,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.003,MESH,Stud • RF.4,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.004,MESH,Stud • LF.1,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.005,MESH,Stud • LF.2,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.006,MESH,Stud • LF.3,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.007,MESH,Stud • LF.4,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.008,MESH,Stud • LB.1,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.009,MESH,Stud • LB.2,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.010,MESH,Stud • LB.3,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.011,MESH,Stud • LB.4,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.012,MESH,Stud • RB.1,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.013,MESH,Stud • RB.2,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.014,MESH,Stud • RB.3,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Anchor stem.015,MESH,Stud • RB.4,02   |   Bearing trestles,Anchor stem,07 • Machined steel,,,,2,6,,0,
+Antiskid 0,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 0.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 1,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 1.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 10,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 10.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 11,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 11.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 12,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 12.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 13,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 13.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 14,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 14.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 15,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 15.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 16,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 16.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 17,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 17.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 18,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 18.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 19,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 19.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 2,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 2.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 20,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 20.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 3,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 3.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 4,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 4.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 5,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 5.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 6,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 6.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 7,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 7.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 8,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 8.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 9,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Antiskid 9.001,MESH,,01   |   Boarding platform,Antiskid 0,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Axle,MESH,,03   |   Axle • rotor journal,Axle,07 • Machined steel,,179,202,5,15,,0,
+Badge enamel,MESH,Drive medallion -1,03   |   Axle • rotor journal,Badge enamel,02 • Petrol enamel,,,,2,6,,0,
+Badge enamel.001,MESH,Drive medallion 1,03   |   Axle • rotor journal,Badge enamel,02 • Petrol enamel,,,,2,6,,0,
+Base • lacquer,MESH,,01   |   Boarding platform,Base • lacquer,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Bearing case -1,EMPTY,,02   |   Bearing trestles,,,,131,166,3,9,,0,
+Bearing case 1,EMPTY,,02   |   Bearing trestles,,,,137,172,3,9,,0,
+Blue spine • LB,MESH,Trestle • LB,02   |   Bearing trestles,Blue spine • RF,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Blue spine • LF,MESH,Trestle • LF,02   |   Bearing trestles,Blue spine • RF,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Blue spine • RB,MESH,Trestle • RB,02   |   Bearing trestles,Blue spine • RF,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Blue spine • RF,MESH,Trestle • RF,02   |   Bearing trestles,Blue spine • RF,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Boarding platform,MESH,,01   |   Boarding platform | RigidBodyWorld,Boarding platform,01 • Warm porcelain,,,,0,0,PASSIVE,0,"BEVEL,WEIGHTED_NORMAL"
+Boarding stripe,MESH,,01   |   Boarding platform,Boarding stripe,05 • Brushed champagne,,,,0,0,,0,
+Boarding stripe.001,MESH,,01   |   Boarding platform,Boarding stripe,04 • Lagoon enamel,,,,0,0,,0,
+Boarding stripe.002,MESH,,01   |   Boarding platform,Boarding stripe,05 • Brushed champagne,,,,0,0,,0,
+Boarding stripe.003,MESH,,01   |   Boarding platform,Boarding stripe,05 • Brushed champagne,,,,0,0,,0,
+Boarding stripe.004,MESH,,01   |   Boarding platform,Boarding stripe,04 • Lagoon enamel,,,,0,0,,0,
+Boarding stripe.005,MESH,,01   |   Boarding platform,Boarding stripe,05 • Brushed champagne,,,,0,0,,0,
+Brass lip,MESH,Rail 00 -1,04   |   Front rail • lace,Brass lip,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.001,MESH,Rail 00 1,05   |   Rear rail • lace,Brass lip.001,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.002,MESH,Rail 01 -1,04   |   Front rail • lace,Brass lip.002,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.003,MESH,Rail 01 1,05   |   Rear rail • lace,Brass lip.003,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.004,MESH,Rail 02 -1,04   |   Front rail • lace,Brass lip.004,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.005,MESH,Rail 02 1,05   |   Rear rail • lace,Brass lip.005,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.006,MESH,Rail 03 -1,04   |   Front rail • lace,Brass lip.006,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.007,MESH,Rail 03 1,05   |   Rear rail • lace,Brass lip.007,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.008,MESH,Rail 04 -1,04   |   Front rail • lace,Brass lip.008,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.009,MESH,Rail 04 1,05   |   Rear rail • lace,Brass lip.009,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.010,MESH,Rail 05 -1,04   |   Front rail • lace,Brass lip.010,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.011,MESH,Rail 05 1,05   |   Rear rail • lace,Brass lip.011,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.012,MESH,Rail 06 -1,04   |   Front rail • lace,Brass lip.012,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.013,MESH,Rail 06 1,05   |   Rear rail • lace,Brass lip.013,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.014,MESH,Rail 07 -1,04   |   Front rail • lace,Brass lip.014,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.015,MESH,Rail 07 1,05   |   Rear rail • lace,Brass lip.015,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.016,MESH,Rail 08 -1,04   |   Front rail • lace,Brass lip.016,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.017,MESH,Rail 08 1,05   |   Rear rail • lace,Brass lip.017,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.018,MESH,Rail 09 -1,04   |   Front rail • lace,Brass lip.018,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.019,MESH,Rail 09 1,05   |   Rear rail • lace,Brass lip.019,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.020,MESH,Rail 10 -1,04   |   Front rail • lace,Brass lip.020,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.021,MESH,Rail 10 1,05   |   Rear rail • lace,Brass lip.021,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.022,MESH,Rail 11 -1,04   |   Front rail • lace,Brass lip.022,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass lip.023,MESH,Rail 11 1,05   |   Rear rail • lace,Brass lip.023,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Brass reveal,MESH,,01   |   Boarding platform,Brass reveal,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 00,MESH,Cabin 00,11   |   Gondola  01,Cab 00,Cabin 01  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 01,MESH,Cabin 01,12   |   Gondola  02,Cab 00,Cabin 02  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 02,MESH,Cabin 02,13   |   Gondola  03,Cab 00,Cabin 03  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 03,MESH,Cabin 03,14   |   Gondola  04,Cab 00,Cabin 04  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 04,MESH,Cabin 04,15   |   Gondola  05,Cab 00,Cabin 05  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 05,MESH,Cabin 05,16   |   Gondola  06,Cab 00,Cabin 06  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 06,MESH,Cabin 06,17   |   Gondola  07,Cab 00,Cabin 07  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 07,MESH,Cabin 07,18   |   Gondola  08,Cab 00,Cabin 08  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 08,MESH,Cabin 08,19   |   Gondola  09,Cab 00,Cabin 09  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 09,MESH,Cabin 09,20   |   Gondola  10,Cab 00,Cabin 10  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 10,MESH,Cabin 10,21   |   Gondola  11,Cab 00,Cabin 11  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cab 11,MESH,Cabin 11,22   |   Gondola  12,Cab 00,Cabin 12  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Cabin 00,EMPTY,Wheel,11   |   Gondola  01,,,,394,416,3,12,,1,
+Cabin 01,EMPTY,Wheel,12   |   Gondola  02,,,,404,426,3,12,,1,
+Cabin 02,EMPTY,Wheel,13   |   Gondola  03,,,,424,446,3,12,,1,
+Cabin 03,EMPTY,Wheel,14   |   Gondola  04,,,,444,466,3,12,,1,
+Cabin 04,EMPTY,Wheel,15   |   Gondola  05,,,,464,486,3,12,,1,
+Cabin 05,EMPTY,Wheel,16   |   Gondola  06,,,,494,516,3,15,,1,
+Cabin 06,EMPTY,Wheel,17   |   Gondola  07,,,,484,506,3,12,,1,
+Cabin 07,EMPTY,Wheel,18   |   Gondola  08,,,,504,526,3,15,,1,
+Cabin 08,EMPTY,Wheel,19   |   Gondola  09,,,,474,496,3,12,,1,
+Cabin 09,EMPTY,Wheel,20   |   Gondola  10,,,,454,476,3,12,,1,
+Cabin 10,EMPTY,Wheel,21   |   Gondola  11,,,,434,456,3,12,,1,
+Cabin 11,EMPTY,Wheel,22   |   Gondola  12,,,,414,436,3,12,,1,
+Camera • SH01,CAMERA,,00   |   Studio • light & camera,58 mm • travelling portrait,,,,,3,66,,1,
+Canopy • crown,MESH,Cabin 00,11   |   Gondola  01,Canopy • crown,Cabin 01  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.001,MESH,Cabin 01,12   |   Gondola  02,Canopy • crown,Cabin 02  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.002,MESH,Cabin 11,22   |   Gondola  12,Canopy • crown,Cabin 12  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.003,MESH,Cabin 02,13   |   Gondola  03,Canopy • crown,Cabin 03  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.004,MESH,Cabin 10,21   |   Gondola  11,Canopy • crown,Cabin 11  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.005,MESH,Cabin 03,14   |   Gondola  04,Canopy • crown,Cabin 04  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.006,MESH,Cabin 09,20   |   Gondola  10,Canopy • crown,Cabin 10  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.007,MESH,Cabin 04,15   |   Gondola  05,Canopy • crown,Cabin 05  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.008,MESH,Cabin 08,19   |   Gondola  09,Canopy • crown,Cabin 09  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.009,MESH,Cabin 06,17   |   Gondola  07,Canopy • crown,Cabin 07  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.010,MESH,Cabin 05,16   |   Gondola  06,Canopy • crown,Cabin 06  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • crown.011,MESH,Cabin 07,18   |   Gondola  08,Canopy • crown,Cabin 08  •  Lacquer,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave,MESH,Cabin 00,11   |   Gondola  01,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.001,MESH,Cabin 01,12   |   Gondola  02,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.002,MESH,Cabin 11,22   |   Gondola  12,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.003,MESH,Cabin 02,13   |   Gondola  03,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.004,MESH,Cabin 10,21   |   Gondola  11,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.005,MESH,Cabin 03,14   |   Gondola  04,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.006,MESH,Cabin 09,20   |   Gondola  10,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.007,MESH,Cabin 04,15   |   Gondola  05,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.008,MESH,Cabin 08,19   |   Gondola  09,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.009,MESH,Cabin 06,17   |   Gondola  07,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.010,MESH,Cabin 05,16   |   Gondola  06,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Canopy • eave.011,MESH,Cabin 07,18   |   Gondola  08,Canopy • eave,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Champagne inlay,MESH,Trestle • RF,02   |   Bearing trestles,Champagne inlay,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Champagne inlay.001,MESH,Trestle • LF,02   |   Bearing trestles,Champagne inlay,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Champagne inlay.002,MESH,Trestle • LB,02   |   Bearing trestles,Champagne inlay,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Champagne inlay.003,MESH,Trestle • RB,02   |   Bearing trestles,Champagne inlay,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Chevron,MESH,Rail 00 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.001,MESH,Rail 00 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.002,MESH,Rail 00 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.003,MESH,Rail 00 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.004,MESH,Rail 00 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.005,MESH,Rail 00 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.006,MESH,Rail 00 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.007,MESH,Rail 00 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.008,MESH,Rail 01 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.009,MESH,Rail 01 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.010,MESH,Rail 01 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.011,MESH,Rail 01 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.012,MESH,Rail 01 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.013,MESH,Rail 01 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.014,MESH,Rail 01 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.015,MESH,Rail 01 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.016,MESH,Rail 02 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.017,MESH,Rail 02 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.018,MESH,Rail 02 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.019,MESH,Rail 02 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.020,MESH,Rail 02 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.021,MESH,Rail 02 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.022,MESH,Rail 02 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.023,MESH,Rail 02 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.024,MESH,Rail 03 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.025,MESH,Rail 03 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.026,MESH,Rail 03 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.027,MESH,Rail 03 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.028,MESH,Rail 03 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.029,MESH,Rail 03 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.030,MESH,Rail 03 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.031,MESH,Rail 03 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.032,MESH,Rail 04 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.033,MESH,Rail 04 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.034,MESH,Rail 04 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.035,MESH,Rail 04 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.036,MESH,Rail 04 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.037,MESH,Rail 04 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.038,MESH,Rail 04 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.039,MESH,Rail 04 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.040,MESH,Rail 05 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.041,MESH,Rail 05 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.042,MESH,Rail 05 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.043,MESH,Rail 05 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.044,MESH,Rail 05 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.045,MESH,Rail 05 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.046,MESH,Rail 05 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.047,MESH,Rail 05 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.048,MESH,Rail 06 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.049,MESH,Rail 06 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.050,MESH,Rail 06 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.051,MESH,Rail 06 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.052,MESH,Rail 06 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.053,MESH,Rail 06 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.054,MESH,Rail 06 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.055,MESH,Rail 06 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.056,MESH,Rail 07 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.057,MESH,Rail 07 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.058,MESH,Rail 07 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.059,MESH,Rail 07 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.060,MESH,Rail 07 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.061,MESH,Rail 07 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.062,MESH,Rail 07 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.063,MESH,Rail 07 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.064,MESH,Rail 08 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.065,MESH,Rail 08 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.066,MESH,Rail 08 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.067,MESH,Rail 08 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.068,MESH,Rail 08 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.069,MESH,Rail 08 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.070,MESH,Rail 08 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.071,MESH,Rail 08 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.072,MESH,Rail 09 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.073,MESH,Rail 09 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.074,MESH,Rail 09 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.075,MESH,Rail 09 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.076,MESH,Rail 09 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.077,MESH,Rail 09 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.078,MESH,Rail 09 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.079,MESH,Rail 09 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.080,MESH,Rail 10 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.081,MESH,Rail 10 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.082,MESH,Rail 10 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.083,MESH,Rail 10 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.084,MESH,Rail 10 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.085,MESH,Rail 10 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.086,MESH,Rail 10 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.087,MESH,Rail 10 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.088,MESH,Rail 11 -1,04   |   Front rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.089,MESH,Rail 11 -1,04   |   Front rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.090,MESH,Rail 11 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.091,MESH,Rail 11 -1,04   |   Front rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.092,MESH,Rail 11 1,05   |   Rear rail • lace,Chevron.002,01 • Warm porcelain,,,,2,6,,0,
+Chevron.093,MESH,Rail 11 1,05   |   Rear rail • lace,Chevron.001,01 • Warm porcelain,,,,2,6,,0,
+Chevron.094,MESH,Rail 11 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Chevron.095,MESH,Rail 11 1,05   |   Rear rail • lace,Chevron,01 • Warm porcelain,,,,2,6,,0,
+Collar stud,MESH,Trestle • RF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.001,MESH,Trestle • RF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.002,MESH,Trestle • RF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.003,MESH,Trestle • RF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.004,MESH,Trestle • LF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.005,MESH,Trestle • LF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.006,MESH,Trestle • LF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.007,MESH,Trestle • LF,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.008,MESH,Trestle • LB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.009,MESH,Trestle • LB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.010,MESH,Trestle • LB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.011,MESH,Trestle • LB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.012,MESH,Trestle • RB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.013,MESH,Trestle • RB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.014,MESH,Trestle • RB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Collar stud.015,MESH,Trestle • RB,02   |   Bearing trestles,Collar stud,05 • Brushed champagne,,,,2,6,,0,
+Copper badge,MESH,Drive medallion -1,03   |   Axle • rotor journal,Copper badge,05 • Brushed champagne,,,,2,6,,0,
+Copper badge.001,MESH,Drive medallion 1,03   |   Axle • rotor journal,Copper badge,05 • Brushed champagne,,,,2,6,,0,
+Cover face,MESH,Drive medallion -1,03   |   Axle • rotor journal,Cover face,01 • Warm porcelain,,,,2,6,,0,
+Cover face.001,MESH,Drive medallion 1,03   |   Axle • rotor journal,Cover face,01 • Warm porcelain,,,,2,6,,0,
+Cross-brace,MESH,,02   |   Bearing trestles,Cross-brace,05 • Brushed champagne,,79,118,5,18,,0,
+Cross-brace.001,MESH,,02   |   Bearing trestles,Cross-brace,05 • Brushed champagne,,79,118,5,18,,0,
+Cross-brace.002,MESH,,02   |   Bearing trestles,Cross-brace.001,05 • Brushed champagne,,88,127,5,18,,0,
+Cross-brace.003,MESH,,02   |   Bearing trestles,Cross-brace.001,05 • Brushed champagne,,88,127,5,18,,0,
+Cross-brace.004,MESH,,02   |   Bearing trestles,Cross-brace.002,05 • Brushed champagne,,97,136,5,18,,0,
+Cross-brace.005,MESH,,02   |   Bearing trestles,Cross-brace.002,05 • Brushed champagne,,97,136,5,18,,0,
+Cross-brace.006,MESH,,02   |   Bearing trestles,Cross-brace,05 • Brushed champagne,,85,124,5,18,,0,
+Cross-brace.007,MESH,,02   |   Bearing trestles,Cross-brace,05 • Brushed champagne,,85,124,5,18,,0,
+Cross-brace.008,MESH,,02   |   Bearing trestles,Cross-brace.001,05 • Brushed champagne,,94,133,5,18,,0,
+Cross-brace.009,MESH,,02   |   Bearing trestles,Cross-brace.001,05 • Brushed champagne,,94,133,5,18,,0,
+Cross-brace.010,MESH,,02   |   Bearing trestles,Cross-brace.002,05 • Brushed champagne,,103,142,5,18,,0,
+Cross-brace.011,MESH,,02   |   Bearing trestles,Cross-brace.002,05 • Brushed champagne,,103,142,5,18,,0,
+Crosshead 0,MESH,,02   |   Bearing trestles,Crosshead 0,04 • Lagoon enamel,,75,117,5,21,,0,"BEVEL,WEIGHTED_NORMAL"
+Crosshead 0.001,MESH,,02   |   Bearing trestles,Crosshead 0,04 • Lagoon enamel,,81,123,5,21,,0,"BEVEL,WEIGHTED_NORMAL"
+Crosshead 1,MESH,,02   |   Bearing trestles,Crosshead 1,01 • Warm porcelain,,84,126,5,21,,0,"BEVEL,WEIGHTED_NORMAL"
+Crosshead 1.001,MESH,,02   |   Bearing trestles,Crosshead 1,01 • Warm porcelain,,90,132,5,21,,0,"BEVEL,WEIGHTED_NORMAL"
+Crosshead 2,MESH,,02   |   Bearing trestles,Crosshead 2,01 • Warm porcelain,,93,135,5,21,,0,"BEVEL,WEIGHTED_NORMAL"
+Crosshead 2.001,MESH,,02   |   Bearing trestles,Crosshead 2,01 • Warm porcelain,,99,141,5,21,,0,"BEVEL,WEIGHTED_NORMAL"
+Deck crest,MESH,,01   |   Boarding platform,Deck crest,02 • Petrol enamel,,,,0,0,,0,
+Deck crest.001,MESH,,01   |   Boarding platform,Deck crest.001,02 • Petrol enamel,,,,0,0,,0,
+Deck crest.002,MESH,,01   |   Boarding platform,Deck crest.002,05 • Brushed champagne,,,,0,0,,0,
+Deck jewel,MESH,,01   |   Boarding platform,Deck jewel,04 • Lagoon enamel,,,,0,0,,0,
+Deck light,MESH,,01   |   Boarding platform,Deck light,10 • Warm marker,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Deck light lens,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.001,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.002,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.003,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.004,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.005,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.006,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.007,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.008,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.009,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.010,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light lens.011,MESH,,01   |   Boarding platform,Deck light lens,10 • Warm marker,,,,0,0,,0,
+Deck light well,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.001,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.002,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.003,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.004,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.005,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.006,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.007,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.008,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.009,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.010,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Deck light well.011,MESH,,01   |   Boarding platform,Deck light well,02 • Petrol enamel,,,,0,0,,0,
+Door kick,MESH,Cabin 00,11   |   Gondola  01,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.001,MESH,Cabin 00,11   |   Gondola  01,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.002,MESH,Cabin 00,11   |   Gondola  01,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.003,MESH,Cabin 00,11   |   Gondola  01,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.004,MESH,Cabin 01,12   |   Gondola  02,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.005,MESH,Cabin 01,12   |   Gondola  02,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.006,MESH,Cabin 01,12   |   Gondola  02,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.007,MESH,Cabin 01,12   |   Gondola  02,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.008,MESH,Cabin 11,22   |   Gondola  12,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.009,MESH,Cabin 11,22   |   Gondola  12,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.010,MESH,Cabin 11,22   |   Gondola  12,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.011,MESH,Cabin 11,22   |   Gondola  12,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.012,MESH,Cabin 02,13   |   Gondola  03,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.013,MESH,Cabin 02,13   |   Gondola  03,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.014,MESH,Cabin 02,13   |   Gondola  03,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.015,MESH,Cabin 02,13   |   Gondola  03,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.016,MESH,Cabin 10,21   |   Gondola  11,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.017,MESH,Cabin 10,21   |   Gondola  11,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.018,MESH,Cabin 10,21   |   Gondola  11,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.019,MESH,Cabin 10,21   |   Gondola  11,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.020,MESH,Cabin 03,14   |   Gondola  04,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.021,MESH,Cabin 03,14   |   Gondola  04,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.022,MESH,Cabin 03,14   |   Gondola  04,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.023,MESH,Cabin 03,14   |   Gondola  04,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.024,MESH,Cabin 09,20   |   Gondola  10,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.025,MESH,Cabin 09,20   |   Gondola  10,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.026,MESH,Cabin 09,20   |   Gondola  10,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.027,MESH,Cabin 09,20   |   Gondola  10,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.028,MESH,Cabin 04,15   |   Gondola  05,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.029,MESH,Cabin 04,15   |   Gondola  05,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.030,MESH,Cabin 04,15   |   Gondola  05,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.031,MESH,Cabin 04,15   |   Gondola  05,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.032,MESH,Cabin 08,19   |   Gondola  09,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.033,MESH,Cabin 08,19   |   Gondola  09,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.034,MESH,Cabin 08,19   |   Gondola  09,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.035,MESH,Cabin 08,19   |   Gondola  09,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.036,MESH,Cabin 06,17   |   Gondola  07,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.037,MESH,Cabin 06,17   |   Gondola  07,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.038,MESH,Cabin 06,17   |   Gondola  07,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.039,MESH,Cabin 06,17   |   Gondola  07,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.040,MESH,Cabin 05,16   |   Gondola  06,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.041,MESH,Cabin 05,16   |   Gondola  06,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.042,MESH,Cabin 05,16   |   Gondola  06,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.043,MESH,Cabin 05,16   |   Gondola  06,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.044,MESH,Cabin 07,18   |   Gondola  08,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.045,MESH,Cabin 07,18   |   Gondola  08,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.046,MESH,Cabin 07,18   |   Gondola  08,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Door kick.047,MESH,Cabin 07,18   |   Gondola  08,Door kick,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Drive medallion -1,EMPTY,Wheel,03   |   Axle • rotor journal,,,,221,244,3,9,,0,
+Drive medallion 1,EMPTY,Wheel,03   |   Axle • rotor journal,,,,208,228,3,9,,0,
+Edge • strip,LIGHT,,00   |   Studio • light & camera,Edge • strip,,,,,0,0,,0,
+Fastener,MESH,Spar 00 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.001,MESH,Spar 00 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.002,MESH,Spar 00 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.003,MESH,Spar 00 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.004,MESH,Spar 00 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.005,MESH,Spar 00 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.006,MESH,Spar 01 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.007,MESH,Spar 01 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.008,MESH,Spar 01 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.009,MESH,Spar 01 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.010,MESH,Spar 01 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.011,MESH,Spar 01 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.012,MESH,Spar 02 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.013,MESH,Spar 02 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.014,MESH,Spar 02 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.015,MESH,Spar 02 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.016,MESH,Spar 02 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.017,MESH,Spar 02 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.018,MESH,Spar 03 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.019,MESH,Spar 03 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.020,MESH,Spar 03 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.021,MESH,Spar 03 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.022,MESH,Spar 03 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.023,MESH,Spar 03 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.024,MESH,Spar 04 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.025,MESH,Spar 04 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.026,MESH,Spar 04 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.027,MESH,Spar 04 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.028,MESH,Spar 04 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.029,MESH,Spar 04 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.030,MESH,Spar 05 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.031,MESH,Spar 05 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.032,MESH,Spar 05 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.033,MESH,Spar 05 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.034,MESH,Spar 05 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.035,MESH,Spar 05 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.036,MESH,Spar 06 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.037,MESH,Spar 06 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.038,MESH,Spar 06 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.039,MESH,Spar 06 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.040,MESH,Spar 06 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.041,MESH,Spar 06 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.042,MESH,Spar 07 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.043,MESH,Spar 07 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.044,MESH,Spar 07 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.045,MESH,Spar 07 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.046,MESH,Spar 07 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.047,MESH,Spar 07 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.048,MESH,Spar 08 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.049,MESH,Spar 08 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.050,MESH,Spar 08 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.051,MESH,Spar 08 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.052,MESH,Spar 08 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.053,MESH,Spar 08 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.054,MESH,Spar 09 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.055,MESH,Spar 09 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.056,MESH,Spar 09 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.057,MESH,Spar 09 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.058,MESH,Spar 09 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.059,MESH,Spar 09 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.060,MESH,Spar 10 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.061,MESH,Spar 10 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.062,MESH,Spar 10 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.063,MESH,Spar 10 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.064,MESH,Spar 10 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.065,MESH,Spar 10 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.066,MESH,Spar 11 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.067,MESH,Spar 11 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.068,MESH,Spar 11 -1,04   |   Front rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.069,MESH,Spar 11 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.070,MESH,Spar 11 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Fastener.071,MESH,Spar 11 1,05   |   Rear rail • lace,Fastener,05 • Brushed champagne,,,,2,6,,0,
+Flange pin,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.001,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.002,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.003,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.004,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.005,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.006,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.007,MESH,Bearing case -1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.008,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.009,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.010,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.011,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.012,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.013,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.014,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Flange pin.015,MESH,Bearing case 1,02   |   Bearing trestles,Flange pin,07 • Machined steel,,,,2,6,,0,
+Fleet ID,MESH,Cabin 00,11   |   Gondola  01,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.001,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.002,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.003,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.004,MESH,Cabin 00,11   |   Gondola  01,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.005,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.006,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.007,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.008,MESH,Cabin 00,11   |   Gondola  01,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.009,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.010,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.011,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.012,MESH,Cabin 00,11   |   Gondola  01,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.013,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.014,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.015,MESH,Cabin 00,11   |   Gondola  01,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.016,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.017,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.018,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.019,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.020,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.021,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.022,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.023,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.024,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.025,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.026,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.027,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.028,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.029,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.030,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.031,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.032,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.033,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.034,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.035,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.036,MESH,Cabin 01,12   |   Gondola  02,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.037,MESH,Cabin 01,12   |   Gondola  02,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.038,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.039,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.040,MESH,Cabin 11,22   |   Gondola  12,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.041,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.042,MESH,Cabin 11,22   |   Gondola  12,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.043,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.044,MESH,Cabin 11,22   |   Gondola  12,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.045,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.046,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.047,MESH,Cabin 11,22   |   Gondola  12,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.048,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.049,MESH,Cabin 11,22   |   Gondola  12,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.050,MESH,Cabin 11,22   |   Gondola  12,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.051,MESH,Cabin 11,22   |   Gondola  12,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.052,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.053,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.054,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.055,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.056,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.057,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.058,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.059,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.060,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.061,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.062,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.063,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.064,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.065,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.066,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.067,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.068,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.069,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.070,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.071,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.072,MESH,Cabin 02,13   |   Gondola  03,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.073,MESH,Cabin 02,13   |   Gondola  03,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.074,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.075,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.076,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.077,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.078,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.079,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.080,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.081,MESH,Cabin 10,21   |   Gondola  11,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.082,MESH,Cabin 03,14   |   Gondola  04,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.083,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.084,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.085,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.086,MESH,Cabin 03,14   |   Gondola  04,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.087,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.088,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.089,MESH,Cabin 03,14   |   Gondola  04,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.090,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.091,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.092,MESH,Cabin 03,14   |   Gondola  04,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.093,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.094,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.095,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.096,MESH,Cabin 03,14   |   Gondola  04,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.097,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.098,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.099,MESH,Cabin 03,14   |   Gondola  04,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.100,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.101,MESH,Cabin 03,14   |   Gondola  04,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.102,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.103,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.104,MESH,Cabin 09,20   |   Gondola  10,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.105,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.106,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.107,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.108,MESH,Cabin 09,20   |   Gondola  10,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.109,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.110,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.111,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.112,MESH,Cabin 09,20   |   Gondola  10,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.113,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.114,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.115,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.116,MESH,Cabin 09,20   |   Gondola  10,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.117,MESH,Cabin 09,20   |   Gondola  10,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.118,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.119,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.120,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.121,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.122,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.123,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.124,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.125,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.126,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.127,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.128,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.129,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.130,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.131,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.132,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.133,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.134,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.135,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.136,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.137,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.138,MESH,Cabin 04,15   |   Gondola  05,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.139,MESH,Cabin 04,15   |   Gondola  05,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.140,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.141,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.142,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.143,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.144,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.145,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.146,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.147,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.148,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.149,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.150,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.151,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.152,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.153,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.154,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.155,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.156,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.157,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.158,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.159,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.160,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.161,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.162,MESH,Cabin 08,19   |   Gondola  09,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.163,MESH,Cabin 08,19   |   Gondola  09,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.164,MESH,Cabin 06,17   |   Gondola  07,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.165,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.166,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.167,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.168,MESH,Cabin 06,17   |   Gondola  07,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.169,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.170,MESH,Cabin 06,17   |   Gondola  07,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.171,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.172,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.173,MESH,Cabin 06,17   |   Gondola  07,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.174,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.175,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.176,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.177,MESH,Cabin 06,17   |   Gondola  07,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.178,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.179,MESH,Cabin 06,17   |   Gondola  07,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.180,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.181,MESH,Cabin 06,17   |   Gondola  07,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.182,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.183,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.184,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.185,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.186,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.187,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.188,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.189,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.190,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.191,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.192,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.193,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.194,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.195,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.196,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.197,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.198,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.199,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.200,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.201,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.202,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.203,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.204,MESH,Cabin 05,16   |   Gondola  06,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.205,MESH,Cabin 05,16   |   Gondola  06,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.206,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.207,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.208,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.209,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.210,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.211,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.212,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.213,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.214,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.215,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.216,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.217,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.218,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.219,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.220,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.221,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.222,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.223,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.224,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.225,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.226,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.227,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.228,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Fleet ID.229,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.230,MESH,Cabin 07,18   |   Gondola  08,Fleet ID.001,10 • Warm marker,,,,2,6,,0,
+Fleet ID.231,MESH,Cabin 07,18   |   Gondola  08,Fleet ID,10 • Warm marker,,,,2,6,,0,
+Flush handle,MESH,Cabin 00,11   |   Gondola  01,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.001,MESH,Cabin 00,11   |   Gondola  01,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.002,MESH,Cabin 00,11   |   Gondola  01,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.003,MESH,Cabin 00,11   |   Gondola  01,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.004,MESH,Cabin 01,12   |   Gondola  02,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.005,MESH,Cabin 01,12   |   Gondola  02,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.006,MESH,Cabin 01,12   |   Gondola  02,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.007,MESH,Cabin 01,12   |   Gondola  02,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.008,MESH,Cabin 11,22   |   Gondola  12,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.009,MESH,Cabin 11,22   |   Gondola  12,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.010,MESH,Cabin 11,22   |   Gondola  12,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.011,MESH,Cabin 11,22   |   Gondola  12,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.012,MESH,Cabin 02,13   |   Gondola  03,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.013,MESH,Cabin 02,13   |   Gondola  03,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.014,MESH,Cabin 02,13   |   Gondola  03,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.015,MESH,Cabin 02,13   |   Gondola  03,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.016,MESH,Cabin 10,21   |   Gondola  11,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.017,MESH,Cabin 10,21   |   Gondola  11,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.018,MESH,Cabin 10,21   |   Gondola  11,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.019,MESH,Cabin 10,21   |   Gondola  11,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.020,MESH,Cabin 03,14   |   Gondola  04,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.021,MESH,Cabin 03,14   |   Gondola  04,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.022,MESH,Cabin 03,14   |   Gondola  04,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.023,MESH,Cabin 03,14   |   Gondola  04,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.024,MESH,Cabin 09,20   |   Gondola  10,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.025,MESH,Cabin 09,20   |   Gondola  10,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.026,MESH,Cabin 09,20   |   Gondola  10,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.027,MESH,Cabin 09,20   |   Gondola  10,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.028,MESH,Cabin 04,15   |   Gondola  05,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.029,MESH,Cabin 04,15   |   Gondola  05,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.030,MESH,Cabin 04,15   |   Gondola  05,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.031,MESH,Cabin 04,15   |   Gondola  05,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.032,MESH,Cabin 08,19   |   Gondola  09,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.033,MESH,Cabin 08,19   |   Gondola  09,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.034,MESH,Cabin 08,19   |   Gondola  09,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.035,MESH,Cabin 08,19   |   Gondola  09,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.036,MESH,Cabin 06,17   |   Gondola  07,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.037,MESH,Cabin 06,17   |   Gondola  07,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.038,MESH,Cabin 06,17   |   Gondola  07,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.039,MESH,Cabin 06,17   |   Gondola  07,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.040,MESH,Cabin 05,16   |   Gondola  06,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.041,MESH,Cabin 05,16   |   Gondola  06,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.042,MESH,Cabin 05,16   |   Gondola  06,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.043,MESH,Cabin 05,16   |   Gondola  06,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.044,MESH,Cabin 07,18   |   Gondola  08,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.045,MESH,Cabin 07,18   |   Gondola  08,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.046,MESH,Cabin 07,18   |   Gondola  08,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Flush handle.047,MESH,Cabin 07,18   |   Gondola  08,Flush handle,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Foot locator,MESH,,01   |   Boarding platform,Foot locator,04 • Lagoon enamel,,,,0,0,,0,
+Foot locator.001,MESH,,01   |   Boarding platform,Foot locator,04 • Lagoon enamel,,,,0,0,,0,
+Foot locator.002,MESH,,01   |   Boarding platform,Foot locator,04 • Lagoon enamel,,,,0,0,,0,
+Foot locator.003,MESH,,01   |   Boarding platform,Foot locator,04 • Lagoon enamel,,,,0,0,,0,
+Foot saddle • LB,MESH,Trestle • LB,02   |   Bearing trestles,Foot saddle • RF,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Foot saddle • LF,MESH,Trestle • LF,02   |   Bearing trestles,Foot saddle • RF,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Foot saddle • RB,MESH,Trestle • RB,02   |   Bearing trestles,Foot saddle • RF,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Foot saddle • RF,MESH,Trestle • RF,02   |   Bearing trestles,Foot saddle • RF,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Foot • engraving,MESH,,01   |   Boarding platform,Foot • engraving,07 • Machined steel,,,,0,0,,0,
+Foot • engraving.001,MESH,,01   |   Boarding platform,Foot • engraving,07 • Machined steel,,,,0,0,,0,
+Foot • engraving.002,MESH,,01   |   Boarding platform,Foot • engraving,07 • Machined steel,,,,0,0,,0,
+Foot • engraving.003,MESH,,01   |   Boarding platform,Foot • engraving,07 • Machined steel,,,,0,0,,0,
+Formed rail,MESH,Rail 00 -1,04   |   Front rail • lace,Formed rail,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.001,MESH,Rail 00 -1,04   |   Front rail • lace,Formed rail.001,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.002,MESH,Rail 00 1,05   |   Rear rail • lace,Formed rail.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.003,MESH,Rail 00 1,05   |   Rear rail • lace,Formed rail.003,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.004,MESH,Rail 01 -1,04   |   Front rail • lace,Formed rail.004,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.005,MESH,Rail 01 -1,04   |   Front rail • lace,Formed rail.005,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.006,MESH,Rail 01 1,05   |   Rear rail • lace,Formed rail.006,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.007,MESH,Rail 01 1,05   |   Rear rail • lace,Formed rail.007,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.008,MESH,Rail 02 -1,04   |   Front rail • lace,Formed rail.008,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.009,MESH,Rail 02 -1,04   |   Front rail • lace,Formed rail.009,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.010,MESH,Rail 02 1,05   |   Rear rail • lace,Formed rail.010,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.011,MESH,Rail 02 1,05   |   Rear rail • lace,Formed rail.011,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.012,MESH,Rail 03 -1,04   |   Front rail • lace,Formed rail.012,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.013,MESH,Rail 03 -1,04   |   Front rail • lace,Formed rail.013,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.014,MESH,Rail 03 1,05   |   Rear rail • lace,Formed rail.014,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.015,MESH,Rail 03 1,05   |   Rear rail • lace,Formed rail.015,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.016,MESH,Rail 04 -1,04   |   Front rail • lace,Formed rail.016,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.017,MESH,Rail 04 -1,04   |   Front rail • lace,Formed rail.017,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.018,MESH,Rail 04 1,05   |   Rear rail • lace,Formed rail.018,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.019,MESH,Rail 04 1,05   |   Rear rail • lace,Formed rail.019,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.020,MESH,Rail 05 -1,04   |   Front rail • lace,Formed rail.020,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.021,MESH,Rail 05 -1,04   |   Front rail • lace,Formed rail.021,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.022,MESH,Rail 05 1,05   |   Rear rail • lace,Formed rail.022,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.023,MESH,Rail 05 1,05   |   Rear rail • lace,Formed rail.023,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.024,MESH,Rail 06 -1,04   |   Front rail • lace,Formed rail.024,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.025,MESH,Rail 06 -1,04   |   Front rail • lace,Formed rail.025,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.026,MESH,Rail 06 1,05   |   Rear rail • lace,Formed rail.026,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.027,MESH,Rail 06 1,05   |   Rear rail • lace,Formed rail.027,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.028,MESH,Rail 07 -1,04   |   Front rail • lace,Formed rail.028,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.029,MESH,Rail 07 -1,04   |   Front rail • lace,Formed rail.029,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.030,MESH,Rail 07 1,05   |   Rear rail • lace,Formed rail.030,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.031,MESH,Rail 07 1,05   |   Rear rail • lace,Formed rail.031,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.032,MESH,Rail 08 -1,04   |   Front rail • lace,Formed rail.032,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.033,MESH,Rail 08 -1,04   |   Front rail • lace,Formed rail.033,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.034,MESH,Rail 08 1,05   |   Rear rail • lace,Formed rail.034,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.035,MESH,Rail 08 1,05   |   Rear rail • lace,Formed rail.035,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.036,MESH,Rail 09 -1,04   |   Front rail • lace,Formed rail.036,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.037,MESH,Rail 09 -1,04   |   Front rail • lace,Formed rail.037,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.038,MESH,Rail 09 1,05   |   Rear rail • lace,Formed rail.038,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.039,MESH,Rail 09 1,05   |   Rear rail • lace,Formed rail.039,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.040,MESH,Rail 10 -1,04   |   Front rail • lace,Formed rail.040,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.041,MESH,Rail 10 -1,04   |   Front rail • lace,Formed rail.041,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.042,MESH,Rail 10 1,05   |   Rear rail • lace,Formed rail.042,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.043,MESH,Rail 10 1,05   |   Rear rail • lace,Formed rail.043,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.044,MESH,Rail 11 -1,04   |   Front rail • lace,Formed rail.044,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.045,MESH,Rail 11 -1,04   |   Front rail • lace,Formed rail.045,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.046,MESH,Rail 11 1,05   |   Rear rail • lace,Formed rail.046,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Formed rail.047,MESH,Rail 11 1,05   |   Rear rail • lace,Formed rail.047,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Gate • apron,MESH,,01   |   Boarding platform,Gate • apron,14 • Deck,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Gate • finished edge,MESH,,01   |   Boarding platform,Gate • finished edge,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Gate • ribbed panel,MESH,,01   |   Boarding platform,Gate • ribbed panel,14 • Deck,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Gaze • SH01,EMPTY,,00   |   Studio • light & camera,,,,,,3,66,,0,
+Guide • Shoe • LB,EMPTY,,08   |   Captive vertical slides | RigidBodyConstraints,,,,,,0,0,,0,
+Guide • Shoe • LF,EMPTY,,08   |   Captive vertical slides | RigidBodyConstraints,,,,,,0,0,,0,
+Guide • Shoe • RB,EMPTY,,08   |   Captive vertical slides | RigidBodyConstraints,,,,,,0,0,,0,
+Guide • Shoe • RF,EMPTY,,08   |   Captive vertical slides | RigidBodyConstraints,,,,,,0,0,,0,
+Hanger 00,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,399,428,5,24,,0,
+Hanger 01,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,409,438,5,24,,0,
+Hanger 02,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,429,458,5,24,,0,
+Hanger 03,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,449,478,5,24,,0,
+Hanger 04,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,469,498,5,24,,0,
+Hanger 05,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,499,528,5,24,,0,
+Hanger 06,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,489,518,5,24,,0,
+Hanger 07,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,509,538,5,24,,0,
+Hanger 08,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,479,508,5,24,,0,
+Hanger 09,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,459,488,5,24,,0,
+Hanger 10,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,439,468,5,24,,0,
+Hanger 11,MESH,Wheel,07   |   Suspension pins,Hanger 00,07 • Machined steel,,419,448,5,24,,0,
+Hanger fork,MESH,Cabin 00,11   |   Gondola  01,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.001,MESH,Cabin 00,11   |   Gondola  01,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.002,MESH,Cabin 00,11   |   Gondola  01,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.003,MESH,Cabin 00,11   |   Gondola  01,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.004,MESH,Cabin 01,12   |   Gondola  02,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.005,MESH,Cabin 01,12   |   Gondola  02,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.006,MESH,Cabin 01,12   |   Gondola  02,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.007,MESH,Cabin 01,12   |   Gondola  02,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.008,MESH,Cabin 11,22   |   Gondola  12,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.009,MESH,Cabin 11,22   |   Gondola  12,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.010,MESH,Cabin 11,22   |   Gondola  12,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.011,MESH,Cabin 11,22   |   Gondola  12,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.012,MESH,Cabin 02,13   |   Gondola  03,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.013,MESH,Cabin 02,13   |   Gondola  03,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.014,MESH,Cabin 02,13   |   Gondola  03,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.015,MESH,Cabin 02,13   |   Gondola  03,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.016,MESH,Cabin 10,21   |   Gondola  11,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.017,MESH,Cabin 10,21   |   Gondola  11,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.018,MESH,Cabin 10,21   |   Gondola  11,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.019,MESH,Cabin 10,21   |   Gondola  11,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.020,MESH,Cabin 03,14   |   Gondola  04,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.021,MESH,Cabin 03,14   |   Gondola  04,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.022,MESH,Cabin 03,14   |   Gondola  04,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.023,MESH,Cabin 03,14   |   Gondola  04,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.024,MESH,Cabin 09,20   |   Gondola  10,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.025,MESH,Cabin 09,20   |   Gondola  10,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.026,MESH,Cabin 09,20   |   Gondola  10,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.027,MESH,Cabin 09,20   |   Gondola  10,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.028,MESH,Cabin 04,15   |   Gondola  05,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.029,MESH,Cabin 04,15   |   Gondola  05,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.030,MESH,Cabin 04,15   |   Gondola  05,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.031,MESH,Cabin 04,15   |   Gondola  05,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.032,MESH,Cabin 08,19   |   Gondola  09,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.033,MESH,Cabin 08,19   |   Gondola  09,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.034,MESH,Cabin 08,19   |   Gondola  09,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.035,MESH,Cabin 08,19   |   Gondola  09,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.036,MESH,Cabin 06,17   |   Gondola  07,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.037,MESH,Cabin 06,17   |   Gondola  07,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.038,MESH,Cabin 06,17   |   Gondola  07,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.039,MESH,Cabin 06,17   |   Gondola  07,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.040,MESH,Cabin 05,16   |   Gondola  06,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.041,MESH,Cabin 05,16   |   Gondola  06,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.042,MESH,Cabin 05,16   |   Gondola  06,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.043,MESH,Cabin 05,16   |   Gondola  06,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.044,MESH,Cabin 07,18   |   Gondola  08,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.045,MESH,Cabin 07,18   |   Gondola  08,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.046,MESH,Cabin 07,18   |   Gondola  08,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hanger fork.047,MESH,Cabin 07,18   |   Gondola  08,Hanger fork,07 • Machined steel,,,,2,6,,0,
+Hex bolt,MESH,Stud • RF.1,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.001,MESH,Stud • RF.2,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.002,MESH,Stud • RF.3,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.003,MESH,Stud • RF.4,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.004,MESH,Stud • LF.1,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.005,MESH,Stud • LF.2,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.006,MESH,Stud • LF.3,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.007,MESH,Stud • LF.4,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.008,MESH,Stud • LB.1,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.009,MESH,Stud • LB.2,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.010,MESH,Stud • LB.3,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.011,MESH,Stud • LB.4,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.012,MESH,Stud • RB.1,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.013,MESH,Stud • RB.2,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.014,MESH,Stud • RB.3,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hex bolt.015,MESH,Stud • RB.4,02   |   Bearing trestles,Hex bolt,07 • Machined steel,,,,2,6,,0,
+Hub back,MESH,Wheel,03   |   Axle • rotor journal,Hub front,02 • Petrol enamel,,157,205,5,18,,0,
+Hub front,MESH,Wheel,03   |   Axle • rotor journal,Hub front,02 • Petrol enamel,,157,205,5,18,,0,
+Hub insert,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Hub insert,04 • Lagoon enamel,,,,2,6,,0,
+Hub insert.001,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Hub insert,04 • Lagoon enamel,,,,2,6,,0,
+ID • plate,MESH,Cabin 00,11   |   Gondola  01,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.001,MESH,Cabin 00,11   |   Gondola  01,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.002,MESH,Cabin 01,12   |   Gondola  02,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.003,MESH,Cabin 01,12   |   Gondola  02,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.004,MESH,Cabin 11,22   |   Gondola  12,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.005,MESH,Cabin 11,22   |   Gondola  12,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.006,MESH,Cabin 02,13   |   Gondola  03,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.007,MESH,Cabin 02,13   |   Gondola  03,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.008,MESH,Cabin 10,21   |   Gondola  11,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.009,MESH,Cabin 10,21   |   Gondola  11,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.010,MESH,Cabin 03,14   |   Gondola  04,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.011,MESH,Cabin 03,14   |   Gondola  04,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.012,MESH,Cabin 09,20   |   Gondola  10,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.013,MESH,Cabin 09,20   |   Gondola  10,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.014,MESH,Cabin 04,15   |   Gondola  05,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.015,MESH,Cabin 04,15   |   Gondola  05,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.016,MESH,Cabin 08,19   |   Gondola  09,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.017,MESH,Cabin 08,19   |   Gondola  09,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.018,MESH,Cabin 06,17   |   Gondola  07,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.019,MESH,Cabin 06,17   |   Gondola  07,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.020,MESH,Cabin 05,16   |   Gondola  06,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.021,MESH,Cabin 05,16   |   Gondola  06,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.022,MESH,Cabin 07,18   |   Gondola  08,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+ID • plate.023,MESH,Cabin 07,18   |   Gondola  08,ID • plate,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Infinity cove,MESH,,00   |   Studio • light & camera,Cyclorama,Seamless lightwell,,,,0,0,,0,
+Isolator,MESH,,01   |   Boarding platform,Isolator,03 • Midnight powder coat,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Journal cage,MESH,Bearing case -1,02   |   Bearing trestles,Journal cage,05 • Brushed champagne,02_assets/sculta/bearing.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Journal cage.001,MESH,Bearing case 1,02   |   Bearing trestles,Journal cage,05 • Brushed champagne,02_assets/sculta/bearing.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Journal housing,MESH,Bearing case -1,02   |   Bearing trestles,Journal housing,02 • Petrol enamel,,,,2,6,,0,
+Journal housing.001,MESH,Bearing case 1,02   |   Bearing trestles,Journal housing,02 • Petrol enamel,,,,2,6,,0,
+Journal ring,MESH,Bearing case -1,02   |   Bearing trestles,Journal ring,04 • Lagoon enamel,,,,2,6,,0,
+Journal ring.001,MESH,Bearing case 1,02   |   Bearing trestles,Journal ring,04 • Lagoon enamel,,,,2,6,,0,
+Landing lip,MESH,,01   |   Boarding platform,Landing lip,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Landing lip • inset,MESH,,01   |   Boarding platform,Landing lip • inset,14 • Deck,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Landing lip • inset.001,MESH,,01   |   Boarding platform,Landing lip • inset,14 • Deck,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Landing lip.001,MESH,,01   |   Boarding platform,Landing lip,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Landing nosing,MESH,,01   |   Boarding platform,Landing nosing,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Landing nosing.001,MESH,,01   |   Boarding platform,Landing nosing,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Lit stud,MESH,Lock 00 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.001,MESH,Lock 00 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.002,MESH,Lock 01 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.003,MESH,Lock 01 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.004,MESH,Lock 11 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.005,MESH,Lock 11 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.006,MESH,Lock 02 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.007,MESH,Lock 02 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.008,MESH,Lock 10 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.009,MESH,Lock 10 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.010,MESH,Lock 03 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.011,MESH,Lock 03 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.012,MESH,Lock 09 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.013,MESH,Lock 09 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.014,MESH,Lock 04 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.015,MESH,Lock 04 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.016,MESH,Lock 08 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.017,MESH,Lock 08 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.018,MESH,Lock 06 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.019,MESH,Lock 06 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.020,MESH,Lock 05 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.021,MESH,Lock 05 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.022,MESH,Lock 07 -1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lit stud.023,MESH,Lock 07 1,07   |   Suspension pins,Lit stud,10 • Warm marker,,,,2,6,,0,
+Lock 00 -1,EMPTY,Wheel,07   |   Suspension pins,,,,408,437,3,15,,0,
+Lock 00 1,EMPTY,Wheel,07   |   Suspension pins,,,,408,437,3,15,,0,
+Lock 01 -1,EMPTY,Wheel,07   |   Suspension pins,,,,418,447,3,15,,0,
+Lock 01 1,EMPTY,Wheel,07   |   Suspension pins,,,,418,447,3,15,,0,
+Lock 02 -1,EMPTY,Wheel,07   |   Suspension pins,,,,438,467,3,15,,0,
+Lock 02 1,EMPTY,Wheel,07   |   Suspension pins,,,,438,467,3,15,,0,
+Lock 03 -1,EMPTY,Wheel,07   |   Suspension pins,,,,458,487,3,15,,0,
+Lock 03 1,EMPTY,Wheel,07   |   Suspension pins,,,,458,487,3,15,,0,
+Lock 04 -1,EMPTY,Wheel,07   |   Suspension pins,,,,478,507,3,15,,0,
+Lock 04 1,EMPTY,Wheel,07   |   Suspension pins,,,,478,507,3,15,,0,
+Lock 05 -1,EMPTY,Wheel,07   |   Suspension pins,,,,508,537,3,15,,0,
+Lock 05 1,EMPTY,Wheel,07   |   Suspension pins,,,,508,537,3,15,,0,
+Lock 06 -1,EMPTY,Wheel,07   |   Suspension pins,,,,498,527,3,15,,0,
+Lock 06 1,EMPTY,Wheel,07   |   Suspension pins,,,,498,527,3,15,,0,
+Lock 07 -1,EMPTY,Wheel,07   |   Suspension pins,,,,518,547,3,15,,0,
+Lock 07 1,EMPTY,Wheel,07   |   Suspension pins,,,,518,547,3,15,,0,
+Lock 08 -1,EMPTY,Wheel,07   |   Suspension pins,,,,488,517,3,15,,0,
+Lock 08 1,EMPTY,Wheel,07   |   Suspension pins,,,,488,517,3,15,,0,
+Lock 09 -1,EMPTY,Wheel,07   |   Suspension pins,,,,468,497,3,15,,0,
+Lock 09 1,EMPTY,Wheel,07   |   Suspension pins,,,,468,497,3,15,,0,
+Lock 10 -1,EMPTY,Wheel,07   |   Suspension pins,,,,448,477,3,15,,0,
+Lock 10 1,EMPTY,Wheel,07   |   Suspension pins,,,,448,477,3,15,,0,
+Lock 11 -1,EMPTY,Wheel,07   |   Suspension pins,,,,428,457,3,15,,0,
+Lock 11 1,EMPTY,Wheel,07   |   Suspension pins,,,,428,457,3,15,,0,
+Lock cap,MESH,Lock 00 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.001,MESH,Lock 00 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.002,MESH,Lock 01 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.003,MESH,Lock 01 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.004,MESH,Lock 11 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.005,MESH,Lock 11 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.006,MESH,Lock 02 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.007,MESH,Lock 02 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.008,MESH,Lock 10 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.009,MESH,Lock 10 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.010,MESH,Lock 03 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.011,MESH,Lock 03 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.012,MESH,Lock 09 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.013,MESH,Lock 09 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.014,MESH,Lock 04 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.015,MESH,Lock 04 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.016,MESH,Lock 08 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.017,MESH,Lock 08 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.018,MESH,Lock 06 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.019,MESH,Lock 06 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.020,MESH,Lock 05 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.021,MESH,Lock 05 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.022,MESH,Lock 07 -1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock cap.023,MESH,Lock 07 1,07   |   Suspension pins,Lock cap,06 • Satin copper,,,,2,6,,0,
+Lock washer,MESH,Lock 00 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.001,MESH,Lock 00 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.002,MESH,Lock 01 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.003,MESH,Lock 01 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.004,MESH,Lock 11 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.005,MESH,Lock 11 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.006,MESH,Lock 02 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.007,MESH,Lock 02 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.008,MESH,Lock 10 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.009,MESH,Lock 10 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.010,MESH,Lock 03 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.011,MESH,Lock 03 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.012,MESH,Lock 09 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.013,MESH,Lock 09 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.014,MESH,Lock 04 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.015,MESH,Lock 04 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.016,MESH,Lock 08 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.017,MESH,Lock 08 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.018,MESH,Lock 06 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.019,MESH,Lock 06 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.020,MESH,Lock 05 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.021,MESH,Lock 05 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.022,MESH,Lock 07 -1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lock washer.023,MESH,Lock 07 1,07   |   Suspension pins,Lock washer,01 • Warm porcelain,,,,2,6,,0,
+Lower bead,MESH,Cabin 00,11   |   Gondola  01,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.001,MESH,Cabin 01,12   |   Gondola  02,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.002,MESH,Cabin 11,22   |   Gondola  12,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.003,MESH,Cabin 02,13   |   Gondola  03,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.004,MESH,Cabin 10,21   |   Gondola  11,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.005,MESH,Cabin 03,14   |   Gondola  04,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.006,MESH,Cabin 09,20   |   Gondola  10,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.007,MESH,Cabin 04,15   |   Gondola  05,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.008,MESH,Cabin 08,19   |   Gondola  09,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.009,MESH,Cabin 06,17   |   Gondola  07,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.010,MESH,Cabin 05,16   |   Gondola  06,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Lower bead.011,MESH,Cabin 07,18   |   Gondola  08,Lower bead,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Marker,MESH,Rail 00 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.001,MESH,Rail 00 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.002,MESH,Rail 00 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.003,MESH,Rail 00 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.004,MESH,Rail 00 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.005,MESH,Rail 00 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.006,MESH,Rail 00 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.007,MESH,Rail 00 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.008,MESH,Rail 01 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.009,MESH,Rail 01 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.010,MESH,Rail 01 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.011,MESH,Rail 01 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.012,MESH,Rail 01 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.013,MESH,Rail 01 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.014,MESH,Rail 01 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.015,MESH,Rail 01 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.016,MESH,Rail 02 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.017,MESH,Rail 02 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.018,MESH,Rail 02 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.019,MESH,Rail 02 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.020,MESH,Rail 02 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.021,MESH,Rail 02 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.022,MESH,Rail 02 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.023,MESH,Rail 02 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.024,MESH,Rail 03 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.025,MESH,Rail 03 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.026,MESH,Rail 03 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.027,MESH,Rail 03 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.028,MESH,Rail 03 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.029,MESH,Rail 03 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.030,MESH,Rail 03 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.031,MESH,Rail 03 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.032,MESH,Rail 04 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.033,MESH,Rail 04 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.034,MESH,Rail 04 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.035,MESH,Rail 04 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.036,MESH,Rail 04 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.037,MESH,Rail 04 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.038,MESH,Rail 04 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.039,MESH,Rail 04 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.040,MESH,Rail 05 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.041,MESH,Rail 05 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.042,MESH,Rail 05 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.043,MESH,Rail 05 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.044,MESH,Rail 05 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.045,MESH,Rail 05 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.046,MESH,Rail 05 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.047,MESH,Rail 05 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.048,MESH,Rail 06 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.049,MESH,Rail 06 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.050,MESH,Rail 06 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.051,MESH,Rail 06 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.052,MESH,Rail 06 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.053,MESH,Rail 06 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.054,MESH,Rail 06 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.055,MESH,Rail 06 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.056,MESH,Rail 07 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.057,MESH,Rail 07 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.058,MESH,Rail 07 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.059,MESH,Rail 07 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.060,MESH,Rail 07 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.061,MESH,Rail 07 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.062,MESH,Rail 07 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.063,MESH,Rail 07 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.064,MESH,Rail 08 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.065,MESH,Rail 08 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.066,MESH,Rail 08 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.067,MESH,Rail 08 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.068,MESH,Rail 08 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.069,MESH,Rail 08 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.070,MESH,Rail 08 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.071,MESH,Rail 08 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.072,MESH,Rail 09 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.073,MESH,Rail 09 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.074,MESH,Rail 09 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.075,MESH,Rail 09 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.076,MESH,Rail 09 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.077,MESH,Rail 09 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.078,MESH,Rail 09 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.079,MESH,Rail 09 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.080,MESH,Rail 10 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.081,MESH,Rail 10 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.082,MESH,Rail 10 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.083,MESH,Rail 10 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.084,MESH,Rail 10 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.085,MESH,Rail 10 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.086,MESH,Rail 10 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.087,MESH,Rail 10 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.088,MESH,Rail 11 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.089,MESH,Rail 11 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.090,MESH,Rail 11 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.091,MESH,Rail 11 -1,04   |   Front rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.092,MESH,Rail 11 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.093,MESH,Rail 11 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.094,MESH,Rail 11 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Marker.095,MESH,Rail 11 1,05   |   Rear rail • lace,Marker,10 • Warm marker,,,,2,6,,0,
+Meridian,MESH,,01   |   Boarding platform,Meridian,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.001,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.002,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.003,MESH,,01   |   Boarding platform,Meridian,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.004,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.005,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.006,MESH,,01   |   Boarding platform,Meridian,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.007,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.008,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.009,MESH,,01   |   Boarding platform,Meridian,05 • Brushed champagne,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.010,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+Meridian.011,MESH,,01   |   Boarding platform,Meridian.001,02 • Petrol enamel,,,,0,0,,0,"BEVEL,WEIGHTED_NORMAL"
+North • silk,LIGHT,,00   |   Studio • light & camera,North • silk,,,,,0,0,,0,
+Panorama glazing,MESH,Cabin 00,11   |   Gondola  01,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.001,MESH,Cabin 01,12   |   Gondola  02,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.002,MESH,Cabin 11,22   |   Gondola  12,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.003,MESH,Cabin 02,13   |   Gondola  03,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.004,MESH,Cabin 10,21   |   Gondola  11,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.005,MESH,Cabin 03,14   |   Gondola  04,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.006,MESH,Cabin 09,20   |   Gondola  10,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.007,MESH,Cabin 04,15   |   Gondola  05,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.008,MESH,Cabin 08,19   |   Gondola  09,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.009,MESH,Cabin 06,17   |   Gondola  07,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.010,MESH,Cabin 05,16   |   Gondola  06,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Panorama glazing.011,MESH,Cabin 07,18   |   Gondola  08,Panorama glazing,09 • Smoked curved glazing,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 00,MESH,Rail 00 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 00.001,MESH,Rail 00 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 01,MESH,Rail 01 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 01.001,MESH,Rail 01 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 02,MESH,Rail 02 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 02.001,MESH,Rail 02 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 03,MESH,Rail 03 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 03.001,MESH,Rail 03 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 04,MESH,Rail 04 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 04.001,MESH,Rail 04 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 05,MESH,Rail 05 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 05.001,MESH,Rail 05 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 06,MESH,Rail 06 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 06.001,MESH,Rail 06 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 07,MESH,Rail 07 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 07.001,MESH,Rail 07 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 08,MESH,Rail 08 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 08.001,MESH,Rail 08 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 09,MESH,Rail 09 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 09.001,MESH,Rail 09 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 10,MESH,Rail 10 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 10.001,MESH,Rail 10 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 11,MESH,Rail 11 -1,04   |   Front rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pin frame 11.001,MESH,Rail 11 1,05   |   Rear rail • lace,Pin frame 00,05 • Brushed champagne,02_assets/sculta/hanger_boss.obj,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar,MESH,Trestle • RF,02   |   Bearing trestles,Pylon collar,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.001,MESH,Trestle • RF,02   |   Bearing trestles,Pylon collar.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.002,MESH,Trestle • RF,02   |   Bearing trestles,Pylon collar.002,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.003,MESH,Trestle • RF,02   |   Bearing trestles,Pylon collar.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.004,MESH,Trestle • LF,02   |   Bearing trestles,Pylon collar,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.005,MESH,Trestle • LF,02   |   Bearing trestles,Pylon collar.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.006,MESH,Trestle • LF,02   |   Bearing trestles,Pylon collar.002,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.007,MESH,Trestle • LF,02   |   Bearing trestles,Pylon collar.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.008,MESH,Trestle • LB,02   |   Bearing trestles,Pylon collar,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.009,MESH,Trestle • LB,02   |   Bearing trestles,Pylon collar.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.010,MESH,Trestle • LB,02   |   Bearing trestles,Pylon collar.002,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.011,MESH,Trestle • LB,02   |   Bearing trestles,Pylon collar.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.012,MESH,Trestle • RB,02   |   Bearing trestles,Pylon collar,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.013,MESH,Trestle • RB,02   |   Bearing trestles,Pylon collar.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.014,MESH,Trestle • RB,02   |   Bearing trestles,Pylon collar.002,02 • Petrol enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon collar.015,MESH,Trestle • RB,02   |   Bearing trestles,Pylon collar.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon • LB,MESH,Trestle • LB,02   |   Bearing trestles,Pylon • RF,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon • LF,MESH,Trestle • LF,02   |   Bearing trestles,Pylon • RF,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon • RB,MESH,Trestle • RB,02   |   Bearing trestles,Pylon • RF,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Pylon • RF,MESH,Trestle • RF,02   |   Bearing trestles,Pylon • RF,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+RIG • Turntable,ARMATURE,,06   |   Motion controls,Wheel • single DOF,,,,,1,7,,0,
+Radiant,MESH,Drive medallion -1,03   |   Axle • rotor journal,Radiant,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.001,MESH,Drive medallion -1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.002,MESH,Drive medallion -1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.003,MESH,Drive medallion -1,03   |   Axle • rotor journal,Radiant,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.004,MESH,Drive medallion -1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.005,MESH,Drive medallion -1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.006,MESH,Drive medallion 1,03   |   Axle • rotor journal,Radiant,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.007,MESH,Drive medallion 1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.008,MESH,Drive medallion 1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.009,MESH,Drive medallion 1,03   |   Axle • rotor journal,Radiant,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.010,MESH,Drive medallion 1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Radiant.011,MESH,Drive medallion 1,03   |   Axle • rotor journal,Radiant.001,10 • Warm marker,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Rail 00 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,371,397,3,12,,0,
+Rail 00 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,364,390,3,12,,0,
+Rail 01 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,381,407,3,12,,0,
+Rail 01 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,374,400,3,12,,0,
+Rail 02 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,391,417,3,12,,0,
+Rail 02 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,384,410,3,12,,0,
+Rail 03 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,361,387,3,12,,0,
+Rail 03 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,354,380,3,12,,0,
+Rail 04 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,351,377,3,12,,0,
+Rail 04 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,344,370,3,12,,0,
+Rail 05 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,341,367,3,12,,0,
+Rail 05 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,334,360,3,12,,0,
+Rail 06 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,346,372,3,12,,0,
+Rail 06 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,339,365,3,12,,0,
+Rail 07 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,356,382,3,12,,0,
+Rail 07 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,349,375,3,12,,0,
+Rail 08 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,366,392,3,12,,0,
+Rail 08 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,359,385,3,12,,0,
+Rail 09 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,396,422,3,12,,0,
+Rail 09 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,389,415,3,12,,0,
+Rail 10 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,386,412,3,12,,0,
+Rail 10 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,379,405,3,12,,0,
+Rail 11 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,376,402,3,12,,0,
+Rail 11 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,369,395,3,12,,0,
+Ridgeline,MESH,Cabin 00,11   |   Gondola  01,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.001,MESH,Cabin 01,12   |   Gondola  02,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.002,MESH,Cabin 11,22   |   Gondola  12,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.003,MESH,Cabin 02,13   |   Gondola  03,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.004,MESH,Cabin 10,21   |   Gondola  11,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.005,MESH,Cabin 03,14   |   Gondola  04,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.006,MESH,Cabin 09,20   |   Gondola  10,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.007,MESH,Cabin 04,15   |   Gondola  05,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.008,MESH,Cabin 08,19   |   Gondola  09,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.009,MESH,Cabin 06,17   |   Gondola  07,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.010,MESH,Cabin 05,16   |   Gondola  06,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Ridgeline.011,MESH,Cabin 07,18   |   Gondola  08,Ridgeline,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Rotor M18,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.001,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.002,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.003,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.004,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.005,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.006,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.007,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.008,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.009,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.010,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.011,MESH,Rotor finishing -1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.012,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.013,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.014,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.015,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.016,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.017,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.018,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.019,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.020,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.021,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.022,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor M18.023,MESH,Rotor finishing 1,03   |   Axle • rotor journal,Rotor M18,07 • Machined steel,,,,2,6,,0,
+Rotor finishing -1,EMPTY,Wheel,03   |   Axle • rotor journal,,,,157,205,3,12,,0,
+Rotor finishing 1,EMPTY,Wheel,03   |   Axle • rotor journal,,,,157,205,3,12,,0,
+Rotor flange,MESH,Wheel,03   |   Axle • rotor journal,Rotor flange,05 • Brushed champagne,02_assets/sculta/flange.obj,157,205,5,18,,0,"BEVEL,WEIGHTED_NORMAL"
+Rotor flange.001,MESH,Wheel,03   |   Axle • rotor journal,Rotor flange,05 • Brushed champagne,02_assets/sculta/flange.obj,157,205,5,18,,0,"BEVEL,WEIGHTED_NORMAL"
+Seal,MESH,Stud • RF.1,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal body,MESH,Drive medallion -1,03   |   Axle • rotor journal,Seal body,04 • Lagoon enamel,,,,2,6,,0,
+Seal body.001,MESH,Drive medallion 1,03   |   Axle • rotor journal,Seal body,04 • Lagoon enamel,,,,2,6,,0,
+Seal.001,MESH,Stud • RF.2,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.002,MESH,Stud • RF.3,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.003,MESH,Stud • RF.4,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.004,MESH,Stud • LF.1,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.005,MESH,Stud • LF.2,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.006,MESH,Stud • LF.3,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.007,MESH,Stud • LF.4,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.008,MESH,Stud • LB.1,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.009,MESH,Stud • LB.2,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.010,MESH,Stud • LB.3,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.011,MESH,Stud • LB.4,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.012,MESH,Stud • RB.1,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.013,MESH,Stud • RB.2,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.014,MESH,Stud • RB.3,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Seal.015,MESH,Stud • RB.4,02   |   Bearing trestles,Seal,03 • Midnight powder coat,,,,2,6,,0,
+Shoe • LB,MESH,,02   |   Bearing trestles | RigidBodyWorld,Shoe • RF,02 • Petrol enamel,02_assets/sculta/shoe.obj,13,35,1,3,ACTIVE,0,"BEVEL,WEIGHTED_NORMAL"
+Shoe • LF,MESH,,02   |   Bearing trestles | RigidBodyWorld,Shoe • RF,02 • Petrol enamel,02_assets/sculta/shoe.obj,7,29,1,3,ACTIVE,0,"BEVEL,WEIGHTED_NORMAL"
+Shoe • RB,MESH,,02   |   Bearing trestles | RigidBodyWorld,Shoe • RF,02 • Petrol enamel,02_assets/sculta/shoe.obj,19,41,1,3,ACTIVE,0,"BEVEL,WEIGHTED_NORMAL"
+Shoe • RF,MESH,,02   |   Bearing trestles | RigidBodyWorld,Shoe • RF,02 • Petrol enamel,02_assets/sculta/shoe.obj,1,23,1,2,ACTIVE,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator,MESH,Cabin 00,11   |   Gondola  01,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.001,MESH,Cabin 00,11   |   Gondola  01,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.002,MESH,Cabin 01,12   |   Gondola  02,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.003,MESH,Cabin 01,12   |   Gondola  02,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.004,MESH,Cabin 11,22   |   Gondola  12,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.005,MESH,Cabin 11,22   |   Gondola  12,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.006,MESH,Cabin 02,13   |   Gondola  03,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.007,MESH,Cabin 02,13   |   Gondola  03,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.008,MESH,Cabin 10,21   |   Gondola  11,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.009,MESH,Cabin 10,21   |   Gondola  11,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.010,MESH,Cabin 03,14   |   Gondola  04,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.011,MESH,Cabin 03,14   |   Gondola  04,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.012,MESH,Cabin 09,20   |   Gondola  10,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.013,MESH,Cabin 09,20   |   Gondola  10,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.014,MESH,Cabin 04,15   |   Gondola  05,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.015,MESH,Cabin 04,15   |   Gondola  05,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.016,MESH,Cabin 08,19   |   Gondola  09,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.017,MESH,Cabin 08,19   |   Gondola  09,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.018,MESH,Cabin 06,17   |   Gondola  07,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.019,MESH,Cabin 06,17   |   Gondola  07,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.020,MESH,Cabin 05,16   |   Gondola  06,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.021,MESH,Cabin 05,16   |   Gondola  06,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.022,MESH,Cabin 07,18   |   Gondola  08,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Side separator.023,MESH,Cabin 07,18   |   Gondola  08,Side separator,05 • Brushed champagne,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve,MESH,Spar 00 -1,04   |   Front rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve ferrule,MESH,Cabin 00,11   |   Gondola  01,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.001,MESH,Cabin 00,11   |   Gondola  01,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.002,MESH,Cabin 01,12   |   Gondola  02,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.003,MESH,Cabin 01,12   |   Gondola  02,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.004,MESH,Cabin 11,22   |   Gondola  12,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.005,MESH,Cabin 11,22   |   Gondola  12,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.006,MESH,Cabin 02,13   |   Gondola  03,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.007,MESH,Cabin 02,13   |   Gondola  03,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.008,MESH,Cabin 10,21   |   Gondola  11,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.009,MESH,Cabin 10,21   |   Gondola  11,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.010,MESH,Cabin 03,14   |   Gondola  04,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.011,MESH,Cabin 03,14   |   Gondola  04,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.012,MESH,Cabin 09,20   |   Gondola  10,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.013,MESH,Cabin 09,20   |   Gondola  10,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.014,MESH,Cabin 04,15   |   Gondola  05,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.015,MESH,Cabin 04,15   |   Gondola  05,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.016,MESH,Cabin 08,19   |   Gondola  09,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.017,MESH,Cabin 08,19   |   Gondola  09,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.018,MESH,Cabin 06,17   |   Gondola  07,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.019,MESH,Cabin 06,17   |   Gondola  07,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.020,MESH,Cabin 05,16   |   Gondola  06,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.021,MESH,Cabin 05,16   |   Gondola  06,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.022,MESH,Cabin 07,18   |   Gondola  08,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve ferrule.023,MESH,Cabin 07,18   |   Gondola  08,Sleeve ferrule,04 • Lagoon enamel,,,,2,6,,0,
+Sleeve.001,MESH,Spar 00 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.002,MESH,Spar 00 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.003,MESH,Spar 00 1,05   |   Rear rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.004,MESH,Spar 00 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.005,MESH,Spar 00 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.006,MESH,Spar 01 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.007,MESH,Spar 01 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.008,MESH,Spar 01 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.009,MESH,Spar 01 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.010,MESH,Spar 01 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.011,MESH,Spar 01 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.012,MESH,Spar 02 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.013,MESH,Spar 02 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.014,MESH,Spar 02 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.015,MESH,Spar 02 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.016,MESH,Spar 02 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.017,MESH,Spar 02 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.018,MESH,Spar 03 -1,04   |   Front rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.019,MESH,Spar 03 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.020,MESH,Spar 03 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.021,MESH,Spar 03 1,05   |   Rear rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.022,MESH,Spar 03 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.023,MESH,Spar 03 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.024,MESH,Spar 04 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.025,MESH,Spar 04 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.026,MESH,Spar 04 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.027,MESH,Spar 04 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.028,MESH,Spar 04 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.029,MESH,Spar 04 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.030,MESH,Spar 05 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.031,MESH,Spar 05 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.032,MESH,Spar 05 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.033,MESH,Spar 05 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.034,MESH,Spar 05 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.035,MESH,Spar 05 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.036,MESH,Spar 06 -1,04   |   Front rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.037,MESH,Spar 06 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.038,MESH,Spar 06 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.039,MESH,Spar 06 1,05   |   Rear rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.040,MESH,Spar 06 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.041,MESH,Spar 06 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.042,MESH,Spar 07 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.043,MESH,Spar 07 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.044,MESH,Spar 07 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.045,MESH,Spar 07 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.046,MESH,Spar 07 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.047,MESH,Spar 07 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.048,MESH,Spar 08 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.049,MESH,Spar 08 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.050,MESH,Spar 08 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.051,MESH,Spar 08 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.052,MESH,Spar 08 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.053,MESH,Spar 08 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.054,MESH,Spar 09 -1,04   |   Front rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.055,MESH,Spar 09 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.056,MESH,Spar 09 -1,04   |   Front rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.057,MESH,Spar 09 1,05   |   Rear rail • lace,Sleeve,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.058,MESH,Spar 09 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.059,MESH,Spar 09 1,05   |   Rear rail • lace,Sleeve.001,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.060,MESH,Spar 10 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.061,MESH,Spar 10 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.062,MESH,Spar 10 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.063,MESH,Spar 10 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.064,MESH,Spar 10 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.065,MESH,Spar 10 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.066,MESH,Spar 11 -1,04   |   Front rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.067,MESH,Spar 11 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.068,MESH,Spar 11 -1,04   |   Front rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.069,MESH,Spar 11 1,05   |   Rear rail • lace,Sleeve.002,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.070,MESH,Spar 11 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Sleeve.071,MESH,Spar 11 1,05   |   Rear rail • lace,Sleeve.003,04 • Lagoon enamel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spar 00 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,307,336,3,12,,0,
+Spar 00 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,303,332,3,12,,0,
+Spar 01 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,300,329,3,12,,0,
+Spar 01 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,296,325,3,12,,0,
+Spar 02 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,286,315,3,12,,0,
+Spar 02 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,282,311,3,12,,0,
+Spar 03 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,272,301,3,12,,0,
+Spar 03 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,268,297,3,12,,0,
+Spar 04 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,258,287,3,12,,0,
+Spar 04 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,254,283,3,12,,0,
+Spar 05 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,244,273,3,12,,0,
+Spar 05 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,240,269,3,12,,0,
+Spar 06 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,230,259,3,12,,0,
+Spar 06 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,226,255,3,12,,0,
+Spar 07 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,237,266,3,12,,0,
+Spar 07 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,233,262,3,12,,0,
+Spar 08 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,251,280,3,12,,0,
+Spar 08 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,247,276,3,12,,0,
+Spar 09 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,265,294,3,12,,0,
+Spar 09 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,261,290,3,12,,0,
+Spar 10 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,279,308,3,12,,0,
+Spar 10 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,275,304,3,12,,0,
+Spar 11 -1,EMPTY,Wheel,04   |   Front rail • lace,,,,293,322,3,12,,0,
+Spar 11 1,EMPTY,Wheel,05   |   Rear rail • lace,,,,289,318,3,12,,0,
+Split door,MESH,Cabin 00,11   |   Gondola  01,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.001,MESH,Cabin 00,11   |   Gondola  01,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.002,MESH,Cabin 01,12   |   Gondola  02,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.003,MESH,Cabin 01,12   |   Gondola  02,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.004,MESH,Cabin 11,22   |   Gondola  12,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.005,MESH,Cabin 11,22   |   Gondola  12,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.006,MESH,Cabin 02,13   |   Gondola  03,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.007,MESH,Cabin 02,13   |   Gondola  03,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.008,MESH,Cabin 10,21   |   Gondola  11,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.009,MESH,Cabin 10,21   |   Gondola  11,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.010,MESH,Cabin 03,14   |   Gondola  04,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.011,MESH,Cabin 03,14   |   Gondola  04,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.012,MESH,Cabin 09,20   |   Gondola  10,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.013,MESH,Cabin 09,20   |   Gondola  10,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.014,MESH,Cabin 04,15   |   Gondola  05,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.015,MESH,Cabin 04,15   |   Gondola  05,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.016,MESH,Cabin 08,19   |   Gondola  09,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.017,MESH,Cabin 08,19   |   Gondola  09,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.018,MESH,Cabin 06,17   |   Gondola  07,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.019,MESH,Cabin 06,17   |   Gondola  07,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.020,MESH,Cabin 05,16   |   Gondola  06,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.021,MESH,Cabin 05,16   |   Gondola  06,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.022,MESH,Cabin 07,18   |   Gondola  08,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Split door.023,MESH,Cabin 07,18   |   Gondola  08,Split door,07 • Machined steel,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 00,MESH,Spar 00 -1,04   |   Front rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 00.001,MESH,Spar 00 1,05   |   Rear rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 01,MESH,Spar 01 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 01.001,MESH,Spar 01 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 02,MESH,Spar 02 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 02.001,MESH,Spar 02 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 03,MESH,Spar 03 -1,04   |   Front rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 03.001,MESH,Spar 03 1,05   |   Rear rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 04,MESH,Spar 04 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 04.001,MESH,Spar 04 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 05,MESH,Spar 05 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 05.001,MESH,Spar 05 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 06,MESH,Spar 06 -1,04   |   Front rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 06.001,MESH,Spar 06 1,05   |   Rear rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 07,MESH,Spar 07 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 07.001,MESH,Spar 07 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 08,MESH,Spar 08 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 08.001,MESH,Spar 08 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 09,MESH,Spar 09 -1,04   |   Front rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 09.001,MESH,Spar 09 1,05   |   Rear rail • lace,Spoke 00,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 10,MESH,Spar 10 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 10.001,MESH,Spar 10 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 11,MESH,Spar 11 -1,04   |   Front rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke 11.001,MESH,Spar 11 1,05   |   Rear rail • lace,Spoke 01,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Spoke gilding,MESH,Spar 00 -1,04   |   Front rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.001,MESH,Spar 00 1,05   |   Rear rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.002,MESH,Spar 01 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.003,MESH,Spar 01 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.004,MESH,Spar 02 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.005,MESH,Spar 02 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.006,MESH,Spar 03 -1,04   |   Front rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.007,MESH,Spar 03 1,05   |   Rear rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.008,MESH,Spar 04 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.009,MESH,Spar 04 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.010,MESH,Spar 05 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.011,MESH,Spar 05 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.012,MESH,Spar 06 -1,04   |   Front rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.013,MESH,Spar 06 1,05   |   Rear rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.014,MESH,Spar 07 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.015,MESH,Spar 07 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.016,MESH,Spar 08 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.017,MESH,Spar 08 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.018,MESH,Spar 09 -1,04   |   Front rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.019,MESH,Spar 09 1,05   |   Rear rail • lace,Spoke gilding,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.020,MESH,Spar 10 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.021,MESH,Spar 10 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.022,MESH,Spar 11 -1,04   |   Front rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Spoke gilding.023,MESH,Spar 11 1,05   |   Rear rail • lace,Spoke gilding.001,05 • Brushed champagne,,,,2,6,,0,
+Stud • LB.1,EMPTY,,02   |   Bearing trestles,,,,29,45,6,15,,0,
+Stud • LB.2,EMPTY,,02   |   Bearing trestles,,,,32,48,6,15,,0,
+Stud • LB.3,EMPTY,,02   |   Bearing trestles,,,,35,51,6,15,,0,
+Stud • LB.4,EMPTY,,02   |   Bearing trestles,,,,38,54,6,15,,0,
+Stud • LF.1,EMPTY,,02   |   Bearing trestles,,,,23,39,6,15,,0,
+Stud • LF.2,EMPTY,,02   |   Bearing trestles,,,,26,42,6,15,,0,
+Stud • LF.3,EMPTY,,02   |   Bearing trestles,,,,29,45,6,15,,0,
+Stud • LF.4,EMPTY,,02   |   Bearing trestles,,,,32,48,6,15,,0,
+Stud • RB.1,EMPTY,,02   |   Bearing trestles,,,,35,51,6,15,,0,
+Stud • RB.2,EMPTY,,02   |   Bearing trestles,,,,38,54,6,15,,0,
+Stud • RB.3,EMPTY,,02   |   Bearing trestles,,,,41,57,6,15,,0,
+Stud • RB.4,EMPTY,,02   |   Bearing trestles,,,,44,60,6,15,,0,
+Stud • RF.1,EMPTY,,02   |   Bearing trestles,,,,17,33,6,15,,0,
+Stud • RF.2,EMPTY,,02   |   Bearing trestles,,,,20,36,6,15,,0,
+Stud • RF.3,EMPTY,,02   |   Bearing trestles,,,,23,39,6,15,,0,
+Stud • RF.4,EMPTY,,02   |   Bearing trestles,,,,26,42,6,15,,0,
+Sun,MESH,Drive medallion -1,03   |   Axle • rotor journal,Sun,05 • Brushed champagne,,,,2,6,,0,
+Sun.001,MESH,Drive medallion 1,03   |   Axle • rotor journal,Sun,05 • Brushed champagne,,,,2,6,,0,
+Suspension 00,MESH,Cabin 00,11   |   Gondola  01,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 01,MESH,Cabin 01,12   |   Gondola  02,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 02,MESH,Cabin 02,13   |   Gondola  03,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 03,MESH,Cabin 03,14   |   Gondola  04,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 04,MESH,Cabin 04,15   |   Gondola  05,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 05,MESH,Cabin 05,16   |   Gondola  06,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 06,MESH,Cabin 06,17   |   Gondola  07,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 07,MESH,Cabin 07,18   |   Gondola  08,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 08,MESH,Cabin 08,19   |   Gondola  09,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 09,MESH,Cabin 09,20   |   Gondola  10,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 10,MESH,Cabin 10,21   |   Gondola  11,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Suspension 11,MESH,Cabin 11,22   |   Gondola  12,Suspension 00,05 • Brushed champagne,,,,2,6,,0,
+Tension lace,MESH,Spar 00 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.001,MESH,Spar 00 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.002,MESH,Spar 00 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.003,MESH,Spar 00 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.004,MESH,Spar 01 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.005,MESH,Spar 01 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.006,MESH,Spar 01 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.007,MESH,Spar 01 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.008,MESH,Spar 02 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.009,MESH,Spar 02 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.010,MESH,Spar 02 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.011,MESH,Spar 02 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.012,MESH,Spar 03 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.013,MESH,Spar 03 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.014,MESH,Spar 03 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.015,MESH,Spar 03 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.016,MESH,Spar 04 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.017,MESH,Spar 04 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.018,MESH,Spar 04 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.019,MESH,Spar 04 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.020,MESH,Spar 05 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.021,MESH,Spar 05 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.022,MESH,Spar 05 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.023,MESH,Spar 05 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.024,MESH,Spar 06 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.025,MESH,Spar 06 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.026,MESH,Spar 06 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.027,MESH,Spar 06 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.028,MESH,Spar 07 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.029,MESH,Spar 07 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.030,MESH,Spar 07 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.031,MESH,Spar 07 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.032,MESH,Spar 08 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.033,MESH,Spar 08 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.034,MESH,Spar 08 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.035,MESH,Spar 08 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.036,MESH,Spar 09 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.037,MESH,Spar 09 -1,04   |   Front rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.038,MESH,Spar 09 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.039,MESH,Spar 09 1,05   |   Rear rail • lace,Tension lace,07 • Machined steel,,,,2,6,,0,
+Tension lace.040,MESH,Spar 10 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.041,MESH,Spar 10 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.042,MESH,Spar 10 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.043,MESH,Spar 10 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.044,MESH,Spar 11 -1,04   |   Front rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.045,MESH,Spar 11 -1,04   |   Front rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Tension lace.046,MESH,Spar 11 1,05   |   Rear rail • lace,Tension lace.002,07 • Machined steel,,,,2,6,,0,
+Tension lace.047,MESH,Spar 11 1,05   |   Rear rail • lace,Tension lace.001,07 • Machined steel,,,,2,6,,0,
+Toe guard,MESH,Cabin 00,11   |   Gondola  01,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.001,MESH,Cabin 01,12   |   Gondola  02,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.002,MESH,Cabin 11,22   |   Gondola  12,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.003,MESH,Cabin 02,13   |   Gondola  03,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.004,MESH,Cabin 10,21   |   Gondola  11,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.005,MESH,Cabin 03,14   |   Gondola  04,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.006,MESH,Cabin 09,20   |   Gondola  10,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.007,MESH,Cabin 04,15   |   Gondola  05,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.008,MESH,Cabin 08,19   |   Gondola  09,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.009,MESH,Cabin 06,17   |   Gondola  07,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.010,MESH,Cabin 05,16   |   Gondola  06,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Toe guard.011,MESH,Cabin 07,18   |   Gondola  08,Toe guard,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Tread • channel,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.001,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.002,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.003,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.004,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.005,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.006,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.007,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.008,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.009,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.010,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.011,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.012,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.013,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.014,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.015,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.016,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.017,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.018,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.019,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.020,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.021,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.022,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.023,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.024,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.025,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.026,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.027,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.028,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.029,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.030,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.031,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.032,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.033,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.034,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.035,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.036,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.037,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.038,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.039,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.040,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.041,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.042,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.043,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.044,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.045,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.046,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.047,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.048,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.049,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.050,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.051,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.052,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.053,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.054,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.055,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.056,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Tread • channel.057,MESH,,01   |   Boarding platform,Tread • channel,07 • Machined steel,,,,0,0,,0,
+Trestle • LB,EMPTY,,02   |   Bearing trestles,,,,65,99,3,9,,0,
+Trestle • LF,EMPTY,,02   |   Bearing trestles,,,,52,86,3,9,,0,
+Trestle • RB,EMPTY,,02   |   Bearing trestles,,,,78,112,3,9,,0,
+Trestle • RF,EMPTY,,02   |   Bearing trestles,,,,39,73,3,9,,0,
+Visor,MESH,Cabin 00,11   |   Gondola  01,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.001,MESH,Cabin 00,11   |   Gondola  01,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.002,MESH,Cabin 01,12   |   Gondola  02,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.003,MESH,Cabin 01,12   |   Gondola  02,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.004,MESH,Cabin 11,22   |   Gondola  12,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.005,MESH,Cabin 11,22   |   Gondola  12,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.006,MESH,Cabin 02,13   |   Gondola  03,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.007,MESH,Cabin 02,13   |   Gondola  03,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.008,MESH,Cabin 10,21   |   Gondola  11,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.009,MESH,Cabin 10,21   |   Gondola  11,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.010,MESH,Cabin 03,14   |   Gondola  04,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.011,MESH,Cabin 03,14   |   Gondola  04,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.012,MESH,Cabin 09,20   |   Gondola  10,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.013,MESH,Cabin 09,20   |   Gondola  10,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.014,MESH,Cabin 04,15   |   Gondola  05,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.015,MESH,Cabin 04,15   |   Gondola  05,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.016,MESH,Cabin 08,19   |   Gondola  09,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.017,MESH,Cabin 08,19   |   Gondola  09,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.018,MESH,Cabin 06,17   |   Gondola  07,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.019,MESH,Cabin 06,17   |   Gondola  07,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.020,MESH,Cabin 05,16   |   Gondola  06,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.021,MESH,Cabin 05,16   |   Gondola  06,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.022,MESH,Cabin 07,18   |   Gondola  08,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Visor.023,MESH,Cabin 07,18   |   Gondola  08,Visor,03 • Midnight powder coat,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Warm kicker,LIGHT,,00   |   Studio • light & camera,Warm kicker,,,,,0,0,,0,
+Washer,MESH,Stud • RF.1,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.001,MESH,Stud • RF.2,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.002,MESH,Stud • RF.3,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.003,MESH,Stud • RF.4,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.004,MESH,Stud • LF.1,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.005,MESH,Stud • LF.2,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.006,MESH,Stud • LF.3,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.007,MESH,Stud • LF.4,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.008,MESH,Stud • LB.1,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.009,MESH,Stud • LB.2,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.010,MESH,Stud • LB.3,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.011,MESH,Stud • LB.4,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.012,MESH,Stud • RB.1,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.013,MESH,Stud • RB.2,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.014,MESH,Stud • RB.3,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Washer.015,MESH,Stud • RB.4,02   |   Bearing trestles,Washer,05 • Brushed champagne,,,,2,6,,0,
+Wheel,EMPTY,,06   |   Motion controls,,,,,,0,0,,1,
+Window card,LIGHT,,00   |   Studio • light & camera,Window card,,,,,0,0,,0,
+Window post,MESH,Cabin 00,11   |   Gondola  01,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.001,MESH,Cabin 00,11   |   Gondola  01,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.002,MESH,Cabin 00,11   |   Gondola  01,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.003,MESH,Cabin 00,11   |   Gondola  01,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.004,MESH,Cabin 01,12   |   Gondola  02,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.005,MESH,Cabin 01,12   |   Gondola  02,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.006,MESH,Cabin 01,12   |   Gondola  02,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.007,MESH,Cabin 01,12   |   Gondola  02,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.008,MESH,Cabin 11,22   |   Gondola  12,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.009,MESH,Cabin 11,22   |   Gondola  12,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.010,MESH,Cabin 11,22   |   Gondola  12,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.011,MESH,Cabin 11,22   |   Gondola  12,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.012,MESH,Cabin 02,13   |   Gondola  03,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.013,MESH,Cabin 02,13   |   Gondola  03,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.014,MESH,Cabin 02,13   |   Gondola  03,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.015,MESH,Cabin 02,13   |   Gondola  03,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.016,MESH,Cabin 10,21   |   Gondola  11,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.017,MESH,Cabin 10,21   |   Gondola  11,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.018,MESH,Cabin 10,21   |   Gondola  11,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.019,MESH,Cabin 10,21   |   Gondola  11,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.020,MESH,Cabin 03,14   |   Gondola  04,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.021,MESH,Cabin 03,14   |   Gondola  04,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.022,MESH,Cabin 03,14   |   Gondola  04,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.023,MESH,Cabin 03,14   |   Gondola  04,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.024,MESH,Cabin 09,20   |   Gondola  10,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.025,MESH,Cabin 09,20   |   Gondola  10,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.026,MESH,Cabin 09,20   |   Gondola  10,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.027,MESH,Cabin 09,20   |   Gondola  10,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.028,MESH,Cabin 04,15   |   Gondola  05,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.029,MESH,Cabin 04,15   |   Gondola  05,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.030,MESH,Cabin 04,15   |   Gondola  05,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.031,MESH,Cabin 04,15   |   Gondola  05,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.032,MESH,Cabin 08,19   |   Gondola  09,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.033,MESH,Cabin 08,19   |   Gondola  09,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.034,MESH,Cabin 08,19   |   Gondola  09,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.035,MESH,Cabin 08,19   |   Gondola  09,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.036,MESH,Cabin 06,17   |   Gondola  07,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.037,MESH,Cabin 06,17   |   Gondola  07,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.038,MESH,Cabin 06,17   |   Gondola  07,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.039,MESH,Cabin 06,17   |   Gondola  07,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.040,MESH,Cabin 05,16   |   Gondola  06,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.041,MESH,Cabin 05,16   |   Gondola  06,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.042,MESH,Cabin 05,16   |   Gondola  06,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.043,MESH,Cabin 05,16   |   Gondola  06,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.044,MESH,Cabin 07,18   |   Gondola  08,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.045,MESH,Cabin 07,18   |   Gondola  08,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.046,MESH,Cabin 07,18   |   Gondola  08,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window post.047,MESH,Cabin 07,18   |   Gondola  08,Window post,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill,MESH,Cabin 00,11   |   Gondola  01,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.001,MESH,Cabin 01,12   |   Gondola  02,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.002,MESH,Cabin 11,22   |   Gondola  12,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.003,MESH,Cabin 02,13   |   Gondola  03,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.004,MESH,Cabin 10,21   |   Gondola  11,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.005,MESH,Cabin 03,14   |   Gondola  04,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.006,MESH,Cabin 09,20   |   Gondola  10,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.007,MESH,Cabin 04,15   |   Gondola  05,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.008,MESH,Cabin 08,19   |   Gondola  09,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.009,MESH,Cabin 06,17   |   Gondola  07,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.010,MESH,Cabin 05,16   |   Gondola  06,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Window sill.011,MESH,Cabin 07,18   |   Gondola  08,Window sill,01 • Warm porcelain,,,,2,6,,0,"BEVEL,WEIGHTED_NORMAL"
+Wire,MESH,Spar 00 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.001,MESH,Spar 00 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.002,MESH,Spar 00 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.003,MESH,Spar 00 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.004,MESH,Spar 01 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.005,MESH,Spar 01 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.006,MESH,Spar 01 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.007,MESH,Spar 01 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.008,MESH,Spar 02 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.009,MESH,Spar 02 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.010,MESH,Spar 02 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.011,MESH,Spar 02 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.012,MESH,Spar 03 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.013,MESH,Spar 03 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.014,MESH,Spar 03 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.015,MESH,Spar 03 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.016,MESH,Spar 04 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.017,MESH,Spar 04 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.018,MESH,Spar 04 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.019,MESH,Spar 04 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.020,MESH,Spar 05 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.021,MESH,Spar 05 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.022,MESH,Spar 05 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.023,MESH,Spar 05 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.024,MESH,Spar 06 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.025,MESH,Spar 06 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.026,MESH,Spar 06 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.027,MESH,Spar 06 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.028,MESH,Spar 07 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.029,MESH,Spar 07 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.030,MESH,Spar 07 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.031,MESH,Spar 07 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.032,MESH,Spar 08 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.033,MESH,Spar 08 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.034,MESH,Spar 08 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.035,MESH,Spar 08 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.036,MESH,Spar 09 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.037,MESH,Spar 09 -1,04   |   Front rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.038,MESH,Spar 09 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.039,MESH,Spar 09 1,05   |   Rear rail • lace,Wire,05 • Brushed champagne,,,,2,6,,0,
+Wire.040,MESH,Spar 10 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.041,MESH,Spar 10 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.042,MESH,Spar 10 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.043,MESH,Spar 10 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.044,MESH,Spar 11 -1,04   |   Front rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.045,MESH,Spar 11 -1,04   |   Front rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,
+Wire.046,MESH,Spar 11 1,05   |   Rear rail • lace,Wire.002,05 • Brushed champagne,,,,2,6,,0,
+Wire.047,MESH,Spar 11 1,05   |   Rear rail • lace,Wire.001,05 • Brushed champagne,,,,2,6,,0,

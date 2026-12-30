@@ -1,0 +1,1 @@
+flange = pipe(.346,.152,.044,segs=120) | cut([cyl(.018,.16,segs=20,at=(.307*cos(2*pi*i/12),.307*sin(2*pi*i/12),0)) for i in range(12)]) | cut([cyl(.040,.16,segs=32,at=(.231*cos(2*pi*(i+.5)/12),.231*sin(2*pi*(i+.5)/12),0)) for i in range(12)])

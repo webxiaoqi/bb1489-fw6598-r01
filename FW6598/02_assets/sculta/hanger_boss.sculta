@@ -1,0 +1,1 @@
+hanger_boss = pipe(.092,.044,.072,segs=72) | cut([cyl(.008,.16,segs=14,at=(.072*cos(2*pi*i/6),.072*sin(2*pi*i/6),0)) for i in range(6)])

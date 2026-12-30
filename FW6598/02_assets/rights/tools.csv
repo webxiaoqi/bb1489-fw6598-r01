@@ -1,0 +1,9 @@
+﻿制作工具,用途,是否随包分发软件,查看或复渲时的需求
+Blender 5.3.1,轮体、吊舱、装配控制、材质、运镜和场景,否,打开和复渲使用约定版本
+Sculta 0.4.7,几何草图与带孔零件的布尔运算,否,直接打开无需安装，另附 4 组程序与 OBJ
+Blender Bullet,四块支脚底板重力落座,否,Blender 内置
+Blender Mantaflow / OpenVDB,固定座舱的气体示踪及求解缓存,否,Blender 内置
+Blender Cycles / Open Image Denoise,CPU 出图与降噪,否,Blender 内置
+AI 辅助 / Codex,方案推演、程序化建模、动画、求解与检查脚本,否,复测与渲染无需网络、在线服务或 API 密钥
+Python 3.10+,文件清单、校验及媒体处理,否,文件检查使用标准库。场景脚本由 Blender 5.3.1 运行
+FFmpeg / ffprobe,PNG 序列编码、预览和画面检查,否,重编码时放入 PATH，打开三维工程不依赖

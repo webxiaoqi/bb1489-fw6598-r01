@@ -1,0 +1,33 @@
+{
+  "project_sha256": "5ae0b6eb987cf8b0a94728ae7df8cad3335a8aebd4e659c44bd28e3c953b2841",
+  "main_sha256": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "simulation": "Mantaflow GAS, fixed cabin geometry, one-way open flow",
+  "range": [
+    1,
+    96
+  ],
+  "frames_read": 96,
+  "resolution": [
+    112,
+    48,
+    56
+  ],
+  "vdb": 96,
+  "uni": 96,
+  "fps": 24,
+  "blender": "5.3.1",
+  "domain": "GAS",
+  "cache": "//../03_cache/air",
+  "baked": true,
+  "obstacles": 0,
+  "external_libraries": 0,
+  "missing_paths": 0,
+  "camera_animation": true,
+  "first_nonzero": 1,
+  "first_downstream": 21,
+  "peak_density": 0.7333984375,
+  "max_occupied_cells": 115202,
+  "unique_fields": 96,
+  "peak_core_density_sum": 398.46771889925003,
+  "note": "Sums are diagnostics in grid units only. The field is not a force measurement. The boundary hull excludes small hanger hardware and the optical bench."
+}

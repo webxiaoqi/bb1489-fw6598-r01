@@ -1,0 +1,7 @@
+* -text -filter
+*.blend binary
+*.mp4 binary
+*.png binary
+*.uni binary
+*.vdb binary
+*.py linguist-language=Python

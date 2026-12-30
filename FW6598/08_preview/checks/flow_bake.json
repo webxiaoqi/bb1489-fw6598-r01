@@ -1,0 +1,19 @@
+{
+  "version": "5.3.1",
+  "frame_range": [
+    1,
+    96
+  ],
+  "fps": 24,
+  "active_collision": true,
+  "cabin_components": 52,
+  "cached": true,
+  "resolution": 112,
+  "vdb_count": 96,
+  "uni_count": 96,
+  "vdb_bytes": 96225465,
+  "elapsed_s": 447.5635852999985,
+  "source_sha256": "e4073895f311a21b66ad4e415a505386e610b897c3b72554b6efa2856ac54932",
+  "output_sha256": "bdc48667a818e9e4288d9cbf47553133076031f5b70928707a6bf9407ab3e461",
+  "localization": "Localized the 30 imported data blocks after baking. No linked library or machine path remains."
+}

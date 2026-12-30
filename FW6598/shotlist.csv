@@ -1,0 +1,3 @@
+﻿shot,role,start,end,frames,fps,seconds,billable_seconds,camera,source,render,output,preview,contact,same_frame
+SH01,主片连续长镜头,1,672,672,24,28,28,Camera • SH01,01_project/FW6598.blend,04_render/SH01/FW_%04d.png,07_output/FW6598_1080p24.mp4,08_preview/shots/SH01_review.mp4,08_preview/shots/SH01_contact.png,08_preview/shots/SH01_check.png
+FLOW,独立气流验证，未剪入主片,1,96,96,24,4,0,FLOW • travelling camera,01_project/FW6598_flow.blend,04_render/FLOW/FW_%04d.png,08_preview/study/FW6598_FLOW_study_1080p24.mp4,08_preview/shots/FLOW_review.mp4,08_preview/shots/FLOW_contact.png,08_preview/shots/FLOW_check.png

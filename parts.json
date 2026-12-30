@@ -1,0 +1,434 @@
+{
+  "file": "BB1489_FW6598_R01_Technical.zip",
+  "bytes": 6087434658,
+  "sha256": "fb28c9fb9a043f6664ca74a3dc9a3cf56edadad6eb3b70d814a5b5f7e1f50952",
+  "parts": [
+    {
+      "part": 1,
+      "name": "BB1489_FW6598_R01_Technical.zip.001",
+      "offset": 0,
+      "size_bytes": 100663296,
+      "sha256": "99b2d8424838abd875c8c105346380febbd1442d3cca3a3b95df53b008ad3632"
+    },
+    {
+      "part": 2,
+      "name": "BB1489_FW6598_R01_Technical.zip.002",
+      "offset": 100663296,
+      "size_bytes": 100663296,
+      "sha256": "4ad46ff29bec78c6a3e1e9126e269297e9cd937d8b217380e7acaa9187c67425"
+    },
+    {
+      "part": 3,
+      "name": "BB1489_FW6598_R01_Technical.zip.003",
+      "offset": 201326592,
+      "size_bytes": 100663296,
+      "sha256": "4863b80e8814c55cd50ff98a9e0c828115638e5b316b2d35510907bde00b5ba3"
+    },
+    {
+      "part": 4,
+      "name": "BB1489_FW6598_R01_Technical.zip.004",
+      "offset": 301989888,
+      "size_bytes": 100663296,
+      "sha256": "e8a6c4cf63dea73db85a53a26e0bd5839ac5c71fcde439bd6b4e9fcfa0eeedbb"
+    },
+    {
+      "part": 5,
+      "name": "BB1489_FW6598_R01_Technical.zip.005",
+      "offset": 402653184,
+      "size_bytes": 100663296,
+      "sha256": "4a8427184390b7c2c21908e13c72ffb0c1042740d2c04dfe1a1293bb20e8bf69"
+    },
+    {
+      "part": 6,
+      "name": "BB1489_FW6598_R01_Technical.zip.006",
+      "offset": 503316480,
+      "size_bytes": 100663296,
+      "sha256": "471f7bd468ef5755f99b252059d5a1431663736657bcb8697ede19b68a259100"
+    },
+    {
+      "part": 7,
+      "name": "BB1489_FW6598_R01_Technical.zip.007",
+      "offset": 603979776,
+      "size_bytes": 100663296,
+      "sha256": "d36a366205cdcc4d13da64286bd917212cb31c51d5c8b22a51d6698481377fc7"
+    },
+    {
+      "part": 8,
+      "name": "BB1489_FW6598_R01_Technical.zip.008",
+      "offset": 704643072,
+      "size_bytes": 100663296,
+      "sha256": "42ea3c2894e6ff3f403266ec93edd7f4e87e6a7a437c34b92ccb58d345542f47"
+    },
+    {
+      "part": 9,
+      "name": "BB1489_FW6598_R01_Technical.zip.009",
+      "offset": 805306368,
+      "size_bytes": 100663296,
+      "sha256": "05a5f8130613218b6e8da70f45da36ec05520e155192add1722e92c259330f64"
+    },
+    {
+      "part": 10,
+      "name": "BB1489_FW6598_R01_Technical.zip.010",
+      "offset": 905969664,
+      "size_bytes": 100663296,
+      "sha256": "ac7deab190825fea943d1234132b6ac72c7e4f6267a19c553cb6cfe73e0df4e3"
+    },
+    {
+      "part": 11,
+      "name": "BB1489_FW6598_R01_Technical.zip.011",
+      "offset": 1006632960,
+      "size_bytes": 100663296,
+      "sha256": "237cf67a9c786792d3f469a12bb0c2529fa47d7cc1f01a37be86ce250a7138b8"
+    },
+    {
+      "part": 12,
+      "name": "BB1489_FW6598_R01_Technical.zip.012",
+      "offset": 1107296256,
+      "size_bytes": 100663296,
+      "sha256": "baa69f49dbe132787115130a4083d299257bcbee4fb56c89d212282dba2487c9"
+    },
+    {
+      "part": 13,
+      "name": "BB1489_FW6598_R01_Technical.zip.013",
+      "offset": 1207959552,
+      "size_bytes": 100663296,
+      "sha256": "a2bc3ae2af06fb167dc109fd1647a531d87916428a05759dce17f42f052e0cb1"
+    },
+    {
+      "part": 14,
+      "name": "BB1489_FW6598_R01_Technical.zip.014",
+      "offset": 1308622848,
+      "size_bytes": 100663296,
+      "sha256": "57b972246c5b8166b6b1cade11b3a920a11c8323d6ad8fc81390290a113de38b"
+    },
+    {
+      "part": 15,
+      "name": "BB1489_FW6598_R01_Technical.zip.015",
+      "offset": 1409286144,
+      "size_bytes": 100663296,
+      "sha256": "dd7bdd46080940f50fc7961f11869b1c46b45483895d7155a032e64981865af4"
+    },
+    {
+      "part": 16,
+      "name": "BB1489_FW6598_R01_Technical.zip.016",
+      "offset": 1509949440,
+      "size_bytes": 100663296,
+      "sha256": "600523205a06c8fd0c9a534ccd16e966c46ab25be263a61922f06d55adde9476"
+    },
+    {
+      "part": 17,
+      "name": "BB1489_FW6598_R01_Technical.zip.017",
+      "offset": 1610612736,
+      "size_bytes": 100663296,
+      "sha256": "8648a4915fdd115ea3f765542df96fe6672752d5959ebcfaa356b43ef5b2cf14"
+    },
+    {
+      "part": 18,
+      "name": "BB1489_FW6598_R01_Technical.zip.018",
+      "offset": 1711276032,
+      "size_bytes": 100663296,
+      "sha256": "6a04e0e1863b0b7501546124224a9c026fc0790536b26e56f8f75479225f4420"
+    },
+    {
+      "part": 19,
+      "name": "BB1489_FW6598_R01_Technical.zip.019",
+      "offset": 1811939328,
+      "size_bytes": 100663296,
+      "sha256": "0f936bc6fc2ab2c55f8e52596ad154a3656eab9db38cd3f07e642e3c33a2c329"
+    },
+    {
+      "part": 20,
+      "name": "BB1489_FW6598_R01_Technical.zip.020",
+      "offset": 1912602624,
+      "size_bytes": 100663296,
+      "sha256": "e6d50f42e2c8589bed9fe13c04265648c435e055b4ace06b201a2925d820e658"
+    },
+    {
+      "part": 21,
+      "name": "BB1489_FW6598_R01_Technical.zip.021",
+      "offset": 2013265920,
+      "size_bytes": 100663296,
+      "sha256": "179a5f8df3efdd30293d996b42170f69172f0bbe5bd1955108e192d50ffb923c"
+    },
+    {
+      "part": 22,
+      "name": "BB1489_FW6598_R01_Technical.zip.022",
+      "offset": 2113929216,
+      "size_bytes": 100663296,
+      "sha256": "4152b89a17414daf3d5db8e165799d0239942958407c3eb6ea089de8824bbcde"
+    },
+    {
+      "part": 23,
+      "name": "BB1489_FW6598_R01_Technical.zip.023",
+      "offset": 2214592512,
+      "size_bytes": 100663296,
+      "sha256": "cb9172563619df43d1b6673e885e079e174eb0e4d3e874ec8b76df9b99b90fce"
+    },
+    {
+      "part": 24,
+      "name": "BB1489_FW6598_R01_Technical.zip.024",
+      "offset": 2315255808,
+      "size_bytes": 100663296,
+      "sha256": "218e9090f08ebc234a633c283005ffc6898eedd95a161ad8ec8e21724a0a244e"
+    },
+    {
+      "part": 25,
+      "name": "BB1489_FW6598_R01_Technical.zip.025",
+      "offset": 2415919104,
+      "size_bytes": 100663296,
+      "sha256": "e94bf0734544b9d459540b23f497052de2358bf200533c488e93a7bb2a37d7a0"
+    },
+    {
+      "part": 26,
+      "name": "BB1489_FW6598_R01_Technical.zip.026",
+      "offset": 2516582400,
+      "size_bytes": 100663296,
+      "sha256": "17aa944dbc37a0edc8b0e7b676e35cea25103e49336f6d06aca5b32f04b7fa82"
+    },
+    {
+      "part": 27,
+      "name": "BB1489_FW6598_R01_Technical.zip.027",
+      "offset": 2617245696,
+      "size_bytes": 100663296,
+      "sha256": "34ac54730a58385229c615a56506984f33a58518d0f66550791efdfd19aa4d9d"
+    },
+    {
+      "part": 28,
+      "name": "BB1489_FW6598_R01_Technical.zip.028",
+      "offset": 2717908992,
+      "size_bytes": 100663296,
+      "sha256": "b4b114ec0ec1c920adb2627f2c7bc8c211e80170a846067440a70d5bcc8c05bf"
+    },
+    {
+      "part": 29,
+      "name": "BB1489_FW6598_R01_Technical.zip.029",
+      "offset": 2818572288,
+      "size_bytes": 100663296,
+      "sha256": "d8a0fa956b073be7abfc33934fddf979b35d88386e0dfc9184ac4db191a08012"
+    },
+    {
+      "part": 30,
+      "name": "BB1489_FW6598_R01_Technical.zip.030",
+      "offset": 2919235584,
+      "size_bytes": 100663296,
+      "sha256": "2b5529a9b459a7ea56466500e84ad7c5c31679ceaf722a0e2771725ba673d8a2"
+    },
+    {
+      "part": 31,
+      "name": "BB1489_FW6598_R01_Technical.zip.031",
+      "offset": 3019898880,
+      "size_bytes": 100663296,
+      "sha256": "5d88a530ca1e4063d01dc45d4f7a7dfa3fb62182fa95c82725112e5c881acb72"
+    },
+    {
+      "part": 32,
+      "name": "BB1489_FW6598_R01_Technical.zip.032",
+      "offset": 3120562176,
+      "size_bytes": 100663296,
+      "sha256": "a44f04ee5a216abd9b7f0ffd6524c29b43c6cb5fe22ceb6a1a518b37ea93bab0"
+    },
+    {
+      "part": 33,
+      "name": "BB1489_FW6598_R01_Technical.zip.033",
+      "offset": 3221225472,
+      "size_bytes": 100663296,
+      "sha256": "216a0c869c8679d18d9805cb93cccfb8f87bdc9125283ebd668343ef2479f248"
+    },
+    {
+      "part": 34,
+      "name": "BB1489_FW6598_R01_Technical.zip.034",
+      "offset": 3321888768,
+      "size_bytes": 100663296,
+      "sha256": "06d1f33aa40c805fb91c54a805ab000011e3bf7d1e84dfb94495c2812a4aff43"
+    },
+    {
+      "part": 35,
+      "name": "BB1489_FW6598_R01_Technical.zip.035",
+      "offset": 3422552064,
+      "size_bytes": 100663296,
+      "sha256": "9f9a55646e427fbf4d8c89d1a13a497ac8c72071330dff6b52268b4bb67a5a24"
+    },
+    {
+      "part": 36,
+      "name": "BB1489_FW6598_R01_Technical.zip.036",
+      "offset": 3523215360,
+      "size_bytes": 100663296,
+      "sha256": "a2d6b5b19f496e37b78914f07303801a5b0ba98c0be762b85568b034a517ab13"
+    },
+    {
+      "part": 37,
+      "name": "BB1489_FW6598_R01_Technical.zip.037",
+      "offset": 3623878656,
+      "size_bytes": 100663296,
+      "sha256": "2077cd54f3986e6d352ddaa5506b8be294c1b9892a470f3a006fcd2027f9ba6e"
+    },
+    {
+      "part": 38,
+      "name": "BB1489_FW6598_R01_Technical.zip.038",
+      "offset": 3724541952,
+      "size_bytes": 100663296,
+      "sha256": "5f8264479b99ae0353e999de47f17497c0f1a211c67191495186f4ba5e8cc7ab"
+    },
+    {
+      "part": 39,
+      "name": "BB1489_FW6598_R01_Technical.zip.039",
+      "offset": 3825205248,
+      "size_bytes": 100663296,
+      "sha256": "97b3b4c61da61d821ddfce55f46920d5da3608339e9d16f2a0da861753f5f11a"
+    },
+    {
+      "part": 40,
+      "name": "BB1489_FW6598_R01_Technical.zip.040",
+      "offset": 3925868544,
+      "size_bytes": 100663296,
+      "sha256": "49b4d4041f6484ebc43bc3096ca878e0ca1fb034ba0758045a90a3c22d84f241"
+    },
+    {
+      "part": 41,
+      "name": "BB1489_FW6598_R01_Technical.zip.041",
+      "offset": 4026531840,
+      "size_bytes": 100663296,
+      "sha256": "bd2f5a70dbcebd5741ba5164dd77c893665e5d16045b6db1d1fa93600eac3a87"
+    },
+    {
+      "part": 42,
+      "name": "BB1489_FW6598_R01_Technical.zip.042",
+      "offset": 4127195136,
+      "size_bytes": 100663296,
+      "sha256": "7d085349de0b65f9b03e22bdf34cffaceba4245e7b6f0a386b930057b869608c"
+    },
+    {
+      "part": 43,
+      "name": "BB1489_FW6598_R01_Technical.zip.043",
+      "offset": 4227858432,
+      "size_bytes": 100663296,
+      "sha256": "2e9aa7fecfd930bc8f0438d4f0c3356111067161b5c5510a86737827fa528b0d"
+    },
+    {
+      "part": 44,
+      "name": "BB1489_FW6598_R01_Technical.zip.044",
+      "offset": 4328521728,
+      "size_bytes": 100663296,
+      "sha256": "14429934caa4dbd49d21ddd4c6906aa077985550c4840b8778a8a10d7fcac134"
+    },
+    {
+      "part": 45,
+      "name": "BB1489_FW6598_R01_Technical.zip.045",
+      "offset": 4429185024,
+      "size_bytes": 100663296,
+      "sha256": "95049c4402433bb37aaf859011179cc0ad47f6d23cd567fb62dc6f60131b21d2"
+    },
+    {
+      "part": 46,
+      "name": "BB1489_FW6598_R01_Technical.zip.046",
+      "offset": 4529848320,
+      "size_bytes": 100663296,
+      "sha256": "151f6f86f2a1c740d57d7691faa450ecae1117f749e2635766784eea72e02955"
+    },
+    {
+      "part": 47,
+      "name": "BB1489_FW6598_R01_Technical.zip.047",
+      "offset": 4630511616,
+      "size_bytes": 100663296,
+      "sha256": "1aef967b5a981a9fe8ffffc074f0d83e3d052e03909b31932877290428b91efa"
+    },
+    {
+      "part": 48,
+      "name": "BB1489_FW6598_R01_Technical.zip.048",
+      "offset": 4731174912,
+      "size_bytes": 100663296,
+      "sha256": "09968c2337a869ed17cd5759226e0617e1ddf36d2be004c601a296cf30dce6cb"
+    },
+    {
+      "part": 49,
+      "name": "BB1489_FW6598_R01_Technical.zip.049",
+      "offset": 4831838208,
+      "size_bytes": 100663296,
+      "sha256": "d96501c87e17d57dfa0ecb5330166acc0c28e7125d50a960d6050c59569e3c61"
+    },
+    {
+      "part": 50,
+      "name": "BB1489_FW6598_R01_Technical.zip.050",
+      "offset": 4932501504,
+      "size_bytes": 100663296,
+      "sha256": "87026f77ec2a4c47126b73ed0ed621889b8d0e8abafd727bce7d8b26ac27a1b9"
+    },
+    {
+      "part": 51,
+      "name": "BB1489_FW6598_R01_Technical.zip.051",
+      "offset": 5033164800,
+      "size_bytes": 100663296,
+      "sha256": "055349567c1bef0360df10867695d41e2cebe901adb0af9d81f1758967c0a6c2"
+    },
+    {
+      "part": 52,
+      "name": "BB1489_FW6598_R01_Technical.zip.052",
+      "offset": 5133828096,
+      "size_bytes": 100663296,
+      "sha256": "10313f96e31ed67a348d8dde4e49ebee2116fed0083aebd1f459da1bb4d16edd"
+    },
+    {
+      "part": 53,
+      "name": "BB1489_FW6598_R01_Technical.zip.053",
+      "offset": 5234491392,
+      "size_bytes": 100663296,
+      "sha256": "8b6f551630b1e6866979d2e39c66773f24f6606935c6fff23306a5f94cafe4cb"
+    },
+    {
+      "part": 54,
+      "name": "BB1489_FW6598_R01_Technical.zip.054",
+      "offset": 5335154688,
+      "size_bytes": 100663296,
+      "sha256": "4ffc8092822c57fd6b23e733ad5cb7ac169d2063ba139af607adc9e2e1fad37b"
+    },
+    {
+      "part": 55,
+      "name": "BB1489_FW6598_R01_Technical.zip.055",
+      "offset": 5435817984,
+      "size_bytes": 100663296,
+      "sha256": "7fd25670edc7f858839d29b159995d46bdfe2dd2fc671afd9310fbe3797e9750"
+    },
+    {
+      "part": 56,
+      "name": "BB1489_FW6598_R01_Technical.zip.056",
+      "offset": 5536481280,
+      "size_bytes": 100663296,
+      "sha256": "61eb8c4b6a303416b9d087f3843cf4457f7bc59dde3a1a64220c7da023b83f7c"
+    },
+    {
+      "part": 57,
+      "name": "BB1489_FW6598_R01_Technical.zip.057",
+      "offset": 5637144576,
+      "size_bytes": 100663296,
+      "sha256": "8f230fd25ff561c7378eb02e3a66d735faee44c4e66ff1d663b82d5cd4200e60"
+    },
+    {
+      "part": 58,
+      "name": "BB1489_FW6598_R01_Technical.zip.058",
+      "offset": 5737807872,
+      "size_bytes": 100663296,
+      "sha256": "976cdc2f31c730fe27674885c5c19ba42a846b89fef94cdbc2fb9b2b663e3448"
+    },
+    {
+      "part": 59,
+      "name": "BB1489_FW6598_R01_Technical.zip.059",
+      "offset": 5838471168,
+      "size_bytes": 100663296,
+      "sha256": "07474d608c00f51d1e5d85acb86358a79dfce0aa5f697c1abfe17d7641ec797a"
+    },
+    {
+      "part": 60,
+      "name": "BB1489_FW6598_R01_Technical.zip.060",
+      "offset": 5939134464,
+      "size_bytes": 100663296,
+      "sha256": "86bf80ed5932315b663f8fff9ca9863f927c8e3cb9a9e06b37edb0610b065616"
+    },
+    {
+      "part": 61,
+      "name": "BB1489_FW6598_R01_Technical.zip.061",
+      "offset": 6039797760,
+      "size_bytes": 47636898,
+      "sha256": "ecd8ed6a648d07b15c7e918ddf94d75d3ab77c3c4921403d9a863dbc35d824fb"
+    }
+  ]
+}
